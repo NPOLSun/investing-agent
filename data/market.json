@@ -1,39 +1,39 @@
 {
-  "asof": "2026-12-02 16:30 KST",
-  "date": "2026-12-02",
-  "market": "kr",
+  "asof": "2026-12-03 07:30 KST",
+  "date": "2026-12-03",
+  "market": "us",
   "prices": {
     "VICR": {
       "ticker": "VICR",
       "market": "US",
-      "price": 146.55,
-      "change_pct": 5.93,
-      "volume_ratio": 1.9,
-      "market_cap": 6763077470
+      "price": 151.78,
+      "change_pct": 3.57,
+      "volume_ratio": 1.32,
+      "market_cap": 7004434451
     },
     "GLW": {
       "ticker": "GLW",
       "market": "US",
-      "price": 118.17,
-      "change_pct": 8.81,
-      "volume_ratio": 1.21,
-      "market_cap": 101791767118
+      "price": 115.73,
+      "change_pct": -2.06,
+      "volume_ratio": 0.66,
+      "market_cap": 99689952889
     },
     "LEU": {
       "ticker": "LEU",
       "market": "US",
-      "price": 91.72,
-      "change_pct": 3.84,
-      "volume_ratio": 1.13,
-      "market_cap": 1891124259
+      "price": 88.3,
+      "change_pct": -3.73,
+      "volume_ratio": 1.1,
+      "market_cap": 1820609197
     },
     "XE": {
       "ticker": "XE",
       "market": "US",
-      "price": 9.41,
-      "change_pct": 8.79,
-      "volume_ratio": 0.81,
-      "market_cap": 3823905014
+      "price": 9.43,
+      "change_pct": 0.21,
+      "volume_ratio": 0.66,
+      "market_cap": 3832032522
     },
     "298040": {
       "ticker": "298040",

@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "last_run": "2026-12-03"
+    "last_run": "2026-12-04"
   },
   "positions": {
     "ess-foil": {
@@ -6457,14 +6457,9 @@
       ]
     },
     "point-of-load": {
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "observations": {
         "royalty_revenue": [
-          {
-            "date": "2026-11-17",
-            "last_seen": "2026-11-17",
-            "value": "{\"value\": 66.6, \"unit\": \"USD million\", \"period\": \"2026Q3\", \"note\": \"변화 없음. 4Q26 신규 실적 미발표, 10-20 발표치·4Q26 가이던스(최소 $43M, 신규계약 미반영) 유지 (2026-11-17 재확인)\"}"
-          },
           {
             "date": "2026-11-18",
             "last_seen": "2026-11-18",
@@ -6519,14 +6514,14 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": 66.6, \"unit\": \"USD million\", \"period\": \"2026Q3\", \"note\": \"변화 없음. 4Q26 신규 실적 미발표(차기 공시 2027-02-19 확정). 11/30 발표된 신규 하이퍼스케일러 라이선스(2027-01-01 효력)는 로열티 $0으로 4Q26 가이던스(최소 $43M)에 영향 없음 (2026-12-03 재확인)\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": 66.6, \"unit\": \"USD million\", \"period\": \"2026Q3\", \"note\": \"변화 없음. 4Q26 신규 실적 미발표(차기 공시 2027-02-19 확정). 11/30 발표된 신규 하이퍼스케일러 라이선스(2027-01-01 효력)는 로열티 $0으로 4Q26 가이던스(최소 $43M)에 영향 없음 (2026-12-04 재확인)\"}"
           }
         ],
         "book_to_bill": [
-          {
-            "date": "2026-11-17",
-            "last_seen": "2026-11-17",
-            "value": "{\"value\": \">1\", \"unit\": \"ratio\", \"period\": \"2026Q4(잠정)\", \"note\": \"변화 없음. 1년 백로그 $406M(3Q26 기준), Q4 첫 2주 신규수주 $100M 유지, 신규 분기데이터 없음 (2026-11-17 재확인)\"}"
-          },
           {
             "date": "2026-11-18",
             "last_seen": "2026-11-18",
@@ -6581,14 +6576,14 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": \">1\", \"unit\": \"ratio\", \"period\": \"2026Q4(잠정)\", \"note\": \"변화 없음. 1년 백로그 $406M(3Q26 기준) 유지, 신규 분기데이터 없음(차기 공시 2027-02-19) (2026-12-03 재확인)\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": \">1\", \"unit\": \"ratio\", \"period\": \"2026Q4(잠정)\", \"note\": \"변화 없음. 1년 백로그 $406M(3Q26 기준) 유지, 신규 분기데이터 없음(차기 공시 2027-02-19) (2026-12-04 재확인)\"}"
           }
         ],
         "itc_status": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": \"1차 ITC(337-TA-1370) Federal Circuit 항소(25-1616) 구두변론(11/3) 이후 판결 여전히 미출. Patently-O 11월 분석(Dyk 판사의 '교체부품 한정' 중간해석 가능성 등)도 해설 수준이며 신규 판결 아님, 결정은 통상 3~6개월 후(2027년 2~5월경 예상, 미확정). 2차 ITC(337-TA-1484) 목표판정일 2027-09-20 유지. 3차 ITC(337-TA-1526) 조사개시(10/9) 후 45일 내(~2026-11-23/28) 목표판정일 설정 예정이나 아직 미설정\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"변화 없음, 신규 판정 없음 (2026-11-18 재확인)\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -6643,14 +6638,14 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": \"1차 ITC(337-TA-1370) Federal Circuit 항소(25-1616) 구두변론 이후 2026-12-03 기준 신규 판결 없음(패널 심의 중, Judge Dyk가 라이선스 범위를 '해당 구매주문서 품목 교체부품'으로 좁게 해석할 가능성 시사 — Patently-O 해설 재인용일 뿐 신규 판결 아님). 2차 ITC(337-TA-1484) 목표판정일 2027-09-20 유지. 3차 ITC(337-TA-1526, 20개사) 조사개시(10/9) 후 45일(~11/23) 경과했으나 목표판정일 설정 공식 확인 여전히 안 됨\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"절차 변화 없음, 신규 판정 없음 (2026-12-03 재확인)\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": \"1차 ITC(337-TA-1370) Federal Circuit 항소(25-1616) 구두변론(11/3) 이후 2026-12-04 기준 신규 판결 없음(Fed Circuit Blog·Patently-O 해설 재인용뿐, 패널 심의 중으로 추정). 2차 ITC(337-TA-1484) 목표판정일 2027-09-20·증거심리 2027년1월·ALJ 최종판정 2027-05-20 유지(USITC 공식문서 재확인). 3차 ITC(337-TA-1526, 20개사) 조사개시(10/9) 후 45일(~11/23) 경과했으나 목표판정일 설정 공식 확인 여전히 안 됨\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"절차 변화 없음, 신규 판정 없음 (2026-12-04 재확인)\"}"
           }
         ],
         "nvidia_reference": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": \"NVIDIA 공식 Vera Rubin/Kyber 실리콘 파트너 14개사 목록에 Vicor 여전히 미포함. MPS가 Vera Rubin 파워스테이지 최대 70% 점유·2026년 실적 $100M+ 기여 주장은 애널리스트 추정 재인용일 뿐 NVIDIA·MPS 공식 확인 없음(미검증, 반복 재인용)\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"변화 없음, 신규 1차 소스 없음 (2026-11-18 재확인)\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -6705,14 +6700,14 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": \"NVIDIA 공식 800VDC 실리콘 파트너 14개사(ADI, AOS, EPC, Infineon, Innoscience, MPS, Navitas, onsemi, Power Integrations, Renesas, Richtek, ROHM, STMicro, TI) 목록에 Vicor 여전히 미포함(2개 독립 소스로 재확인). MPS의 Vera Rubin 파워스테이지 최대 70% 점유 주장은 애널리스트 추정 재인용일 뿐 NVIDIA·MPS 공식 확인 없음(미검증, 반복)\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"변화 없음, 신규 1차 소스 없음 (2026-12-03 재확인)\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": \"NVIDIA 공식 800VDC 실리콘 파트너 14개사 목록에 Vicor 여전히 미포함. 투자 뉴스레터(Substack)가 Vicor를 GTC 2026 'design-in partner'로 거론하나 NVIDIA 공식 확인 없음(미검증, 반복)\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"변화 없음, 신규 1차 소스 없음 (2026-12-04 재확인)\"}"
           }
         ],
         "vdc_adoption": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": \"Vicor 개별 소켓·레퍼런스 디자인 관련 신규 1차 소스 확인 없음\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"변화 없음 (2026-11-18 재확인)\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -6767,6 +6762,11 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": \"Vicor 개별 소켓·레퍼런스 디자인 채택 관련 신규 1차 소스 확인 없음. NVIDIA 800VDC 생태계 파트너 구성(Infineon·MPS·Navitas 등)은 기존과 동일\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"변화 없음 (2026-12-03 재확인)\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": \"Vicor 개별 소켓·레퍼런스 디자인 채택 관련 신규 1차 소스 확인 없음. NVIDIA는 Vera Rubin이 월 1,000랙 이상 대량생산 단계에 진입했다고 공식 언급했으나 전력단 개별 공급사 정보는 비공개\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"변화 없음 (2026-12-04 재확인)\"}"
           }
         ],
         "신규 라이선스 2Q26 매출 기여": [
@@ -7696,7 +7696,7 @@
       ]
     },
     "optical-material": {
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "observations": {
         "optical_growth": [
           {
@@ -7723,11 +7723,6 @@
           }
         ],
         "hyperscaler_contracts": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": 7, \"unit\": \"건\", \"period\": \"2026 누적(11월 기준)\", \"note\": \"2026-11-18 재검색(Meta/NVIDIA/Amazon/미공개2건/Verizon/AT&T)에서도 신규 계약 미확인, 기존 7건 유지\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -7782,14 +7777,14 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": 7, \"unit\": \"건\", \"period\": \"2026 누적(12월 기준)\", \"note\": \"2026-12-03 재검색(Meta/NVIDIA/Amazon/미공개2건/Verizon/AT&T)에서도 신규 계약·미갱신·축소 사실 미확인, 기존 7건 유지\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": 7, \"unit\": \"건\", \"period\": \"2026 누적(12월 기준)\", \"note\": \"2026-12-04 재검색(Meta/NVIDIA/Amazon/미공개2건/Verizon/AT&T)에서도 신규 계약·미갱신·축소 사실 미확인, 기존 7건 유지\"}"
           }
         ],
         "springboard": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": 40, \"unit\": \"십억달러(2030 연환산 매출 목표)\", \"period\": \"2026Q4\", \"note\": \"2026-11-18 재검색에서도 20-30-40 목표(2026년말 200억→2028년 300억→2030년 400억달러) 및 2027~2030 CAGR 19% 가이던스 변동 없음, 하향 징후 없음\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -7844,6 +7839,11 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": 40, \"unit\": \"십억달러(2030 연환산 매출 목표)\", \"period\": \"2026Q4\", \"note\": \"2026-12-03 재검색에서도 20-30-40 목표 및 2027~2030 CAGR 19% 가이던스 변동 없음. 직전 공식 갱신은 10/27 Q3 실적콜\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": 40, \"unit\": \"십억달러(2030 연환산 매출 목표)\", \"period\": \"2026Q4\", \"note\": \"2026-12-04 재검색에서도 20-30-40 목표 및 2027~2030 CAGR 19% 가이던스 변동 없음. Q3 런레이트 203억달러로 2026 목표 조기 달성 유지. 직전 공식 갱신은 10/27 Q3 실적콜\"}"
           }
         ],
         "Meta 계약 규모": [
@@ -8854,6 +8854,11 @@
             "date": "2026-12-02",
             "last_seen": "2026-12-02",
             "value": "약 -53.8%"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "약 -53.2%"
           }
         ],
         "나스닥종합": [
@@ -9054,22 +9059,43 @@
         "최소수입가격(폴리실리콘)": [
           {
             "date": "2026-12-02",
-            "last_seen": "2026-12-03",
+            "last_seen": "2026-12-04",
             "value": "kg당 21달러"
           }
         ],
         "시행일": [
           {
             "date": "2026-12-02",
-            "last_seen": "2026-12-03",
+            "last_seen": "2026-12-04",
             "value": "2026-12-04"
           }
         ],
         "관세율": [
           {
             "date": "2026-12-03",
-            "last_seen": "2026-12-03",
+            "last_seen": "2026-12-04",
             "value": "15% 종가세"
+          }
+        ],
+        "종가(2026-12-03)": [
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "119.63달러 (+3.37%)"
+          }
+        ],
+        "1주일 수익률": [
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "+19.3%"
+          }
+        ],
+        "최소수입가격(웨이퍼/잉곳)": [
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "kg당 100달러"
           }
         ]
       },
@@ -10708,18 +10734,39 @@
               "from_feed": false
             }
           ]
+        },
+        {
+          "signal": "GLW는 2026-12-03 119.63달러로 마감(+3.37%)하며 사상최고가(255.69, 2026-06",
+          "level": "YELLOW",
+          "first_seen": "2026-12-04",
+          "last_seen": "2026-12-04",
+          "count": 1,
+          "summary": "GLW는 2026-12-03 119.63달러로 마감(+3.37%)하며 사상최고가(255.69, 2026-06-29) 대비 약 -53.2% 낙폭을 유지한 채 단기 급반등(1주 +19.3%)을 이어갔다. 오늘 점검(하이퍼스케일러 계약, Springboard 목표, 경쟁사 capa 동향, Hemlock/Solar 정책)에서도 코닝 고유의 펀더멘털 훼손 사실(K1~K6)은 확인되지 않았다.",
+          "sources": [
+            {
+              "url": "https://www.gurufocus.com/news/9238725/corning-inc-glw-shares-surge-34-what-gf-score-of-77-tells-investors",
+              "outlet": "gurufocus.com",
+              "date": "2026-12-03",
+              "tier": "S2",
+              "note": "",
+              "from_feed": false
+            },
+            {
+              "url": "https://www.marketbeat.com/instant-alerts/price-corning-nyse-glw-stock-price-up-35-still-a-buy-2026-12-03/",
+              "outlet": "marketbeat.com",
+              "date": "2026-12-03",
+              "tier": "S2",
+              "note": "",
+              "from_feed": false
+            }
+          ]
         }
       ]
     },
     "smr-developer": {
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "observations": {
         "nrc_permit": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": \"건설허가(CP) 발급 완료(2026-11-09) 상태 유지, 운영허가(OL) 신청은 아직 제출 전(설계 표준화·공급망 준비 단계)\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"11/17 관측 대비 변화 없음(2026-11-18 재확인)\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -10774,14 +10821,14 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": \"건설허가(CP) 발급 완료(2026-11-09) 상태 유지, 운영허가(OL) 신청은 아직 제출 전\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"12/2 관측 대비 변화 없음(2026-12-03 재확인). 다만 BAAJA 서명으로 향후 OL 심사절차(의무청문회 폐지) 자체가 단축될 잠재력 확인\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": \"건설허가(CP) 발급 완료(2026-11-09) 상태 유지, 운영허가(OL) 신청은 아직 제출 전. BAAJA(비쟁송 허가 의무청문회 폐지 포함) 2026-12-03 트럼프 서명으로 발효 — 향후 OL 심사 단축 가능성 구체화\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"12/3 대비 변화: 법안이 서명 예정→실제 서명·발효로 전환(whitehouse.gov 확인, 2026-12-04 재확인). CP 자체 변화 없음. K1/A1 해당없음\"}"
           }
         ],
         "dow_fid": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": \"최종FID 2028년 이전 불가(변동없음), 예비투자결정 2027년 전망, 최초 발전·증기 목표 2033년경 유지. Xe-100 설계 완료가 예비FID 전제조건은 아님(Q3 실적콜 재확인)\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"11/17 관측 대비 실질 변화 없음\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -10836,14 +10883,14 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": \"최종FID 2028년 이전 불가(변동없음), 예비투자결정 2027년 전망 유지\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"12/2 관측 대비 변화 없음(fool.com 2026-12-01 기사 재확인). K2 해당없음\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": \"최종FID 2028년 이전 불가(변동없음), 예비투자결정 2027년 전망 유지\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"12/3 관측 대비 변화 없음(2026-12-04 texastribune.com/canarymedia.com 재확인). K2 해당없음\"}"
           }
         ],
         "cash_runway": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": 35.2, \"unit\": \"분기\", \"period\": \"2026Q3\", \"note\": \"신규 10-Q·증자 공시 없음(2026-11-18 SEC EDGAR 재확인, 2026-11-12 Q3 10-Q 기준 값 유지). K5 해당없음\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -10898,14 +10945,14 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": 35.2, \"unit\": \"분기\", \"period\": \"2026Q3\", \"note\": \"신규 10-Q·8-K·증자·ATM 공시 없음(2026-12-03 재확인, 2026-11-12 Q3 10-Q 기준 총 유동성 $1.8B 값 유지). K5 해당없음\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": 35.2, \"unit\": \"분기\", \"period\": \"2026Q3\", \"note\": \"신규 8-K는 이사회 임원 선임 공시(12/1)뿐, 증자·ATM 공시 없음(2026-12-04 SEC EDGAR 재확인). 총 유동성 $1.8B 값 유지. K5 해당없음\"}"
           }
         ],
         "competitor_first": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": \"Oklo Aurora-INL 2027말~2028초 목표 유지(Groves-1 DOE 무제한운영 승인 11/11, Centrus 연료공급계약 11/12), Kairos Hermes2 2030년, TerraPower Kemmerer 2030~2031년, NuScale Doosan과 1차품 제작 자금집행 개시(상업운전 수주는 아님). 모두 전력 상업운전 미도달\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"11/17 관측 대비 실질 변화 없음. K6 해당없음\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -10960,14 +11007,14 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": \"Oklo·Kairos·NuScale 모두 전력 상업운전 미도달 유지. TerraPower Natrium(건설허가 2026-03 발급)이 경쟁사 중 진척 선두로 재확인됨. BofA·UBS가 Oklo 1년 지연 반영한 목표가 하향은 12/2 관측과 동일 사안(신규 아님)\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"12/2 관측 대비 실질 변화 없음(2026-12-03 재확인). K6 해당없음\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": \"Oklo·Kairos·TerraPower·NuScale 모두 전력 상업운전 미도달 유지(TerraPower 2031년, Oklo 2028~2029년, Kairos 2030년 전망)\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"12/3 관측 대비 실질 변화 없음(2026-12-04 재확인). K6 해당없음\"}"
           }
         ],
         "trisox": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": 0, \"unit\": \"%\", \"period\": \"2026Q4\", \"note\": \"TX-1 여전히 미가동, 인테리어·설비설치 단계. 완공목표 2027년·연료생산개시 2028년초 유지(변화없음, 2026-11-18 확인)\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -11022,6 +11069,11 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": 0, \"unit\": \"%\", \"period\": \"2026Q4\", \"note\": \"TX-1 건물 완공(2026-09) 후 인테리어·설비설치 단계 유지. 완공목표 2028년 상반기·연료생산개시 2028년초 유지(변화없음, 2026-12-03 재확인). K4 해당없음\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": 0, \"unit\": \"%\", \"period\": \"2026Q4\", \"note\": \"TX-1 여전히 미가동 상태, 신규 변경 확인 자료 없음(2026-12-04 재확인). 완공목표 2028년 상반기·연료생산개시 2028년초 유지. K4 해당없음\"}"
           }
         ],
         "DOE 총 비용분담": [
@@ -11448,6 +11500,13 @@
             "last_seen": "2026-12-03",
             "value": "62-33 (2026-11-19)"
           }
+        ],
+        "Hartlepool 규모": [
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "최대 12기 · 960MWe"
+          }
         ]
       },
       "open_flags": [
@@ -11755,18 +11814,89 @@
               "from_feed": true
             }
           ]
+        },
+        {
+          "signal": "트럼프, 에너지 프로젝트 승인 절차 단축 위한 인허가 법안에 서명",
+          "level": "YELLOW",
+          "first_seen": "2026-12-04",
+          "last_seen": "2026-12-04",
+          "count": 1,
+          "summary": "트럼프 대통령이 2026-12-03 Bipartisan American Affordability and Jobs Act(BAAJA)에 실제로 서명해 발효시켰다(12/3 관측에선 '서명 예정'이었던 사안의 확정). 이 법에는 비쟁송 원자력 허가신청에 대한 NRC 의무청문회를 폐지하는 조항이 포함돼 있어, X-energy가 향후 제출할 Seadrift 운영허가(OL) 심사 기간이 단축될 잠재력이 커졌다. 다만 이는 일반 에너지 인허가 개혁법으로 X-energy·Seadrift를 특정해 명시한 내용은 아니며, OL 신청 자체는 아직 제출 전이다.",
+          "sources": [
+            {
+              "url": "https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law",
+              "outlet": "whitehouse.gov",
+              "date": "2026-12-03",
+              "tier": "S1",
+              "note": "",
+              "from_feed": false
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+              "outlet": "cnbc.com",
+              "date": "2026-12-03",
+              "tier": "S2",
+              "note": "",
+              "from_feed": false
+            },
+            {
+              "url": "https://www.washingtonpost.com/business/2026/12/03/trump-energy-projects-permitting-bill/35ee9466-ef12-11f1-9a60-dca748881cec_story.html",
+              "outlet": "washingtonpost.com",
+              "date": "2026-12-03",
+              "tier": "S2",
+              "note": "",
+              "from_feed": false
+            },
+            {
+              "url": "https://t.me/realtime_breaking/336357",
+              "outlet": "텔레그램 빠른속보(특파원김씨)",
+              "date": "2026-12-04",
+              "tier": "S3",
+              "note": "",
+              "from_feed": true
+            }
+          ]
+        },
+        {
+          "signal": "영국 정부가 2026-12-03 Centrica·X-energy의 Hartlepool Xe-100 프로젝트(",
+          "level": "YELLOW",
+          "first_seen": "2026-12-04",
+          "last_seen": "2026-12-04",
+          "count": 1,
+          "summary": "영국 정부가 2026-12-03 Centrica·X-energy의 Hartlepool Xe-100 프로젝트(최대 12기, 960MW)를 영국 'Advanced Nuclear Pipeline' 제도에 첫 번째로 공식 승인(accepted)했다. 이는 2026년 2월 도입된 Advanced Nuclear Framework 하 수개월간의 프로젝트 준비도 평가를 거친 결과이나, 영국 정부 스스로도 이것이 최종 인허가(consent)나 자금조달을 보장하지 않는다고 명시했다. 조건부 파이프라인의 한 단계가 진전된 것으로, 확정 수주(FID)는 아니다.",
+          "sources": [
+            {
+              "url": "https://www.globenewswire.com/news-release/2026/12/03/3414529/0/en/centrica-and-x-energy-first-to-be-accepted-into-united-kingdom-s-advanced-nuclear-pipeline.html",
+              "outlet": "globenewswire.com (공식 보도자료)",
+              "date": "2026-12-03",
+              "tier": "S1",
+              "note": "",
+              "from_feed": false
+            },
+            {
+              "url": "https://www.powermag.com/x-energy-and-centrica-secure-first-uk-advanced-nuclear-pipeline-endorsement-for-960-mw-hartlepool-project/",
+              "outlet": "powermag.com",
+              "date": "2026-12-03",
+              "tier": "S2",
+              "note": "",
+              "from_feed": false
+            },
+            {
+              "url": "https://www.newcivilengineer.com/latest/uks-advanced-nuclear-pipeline-opens-with-x-energy-and-centricas-hartlepool-project-03-12-2026/",
+              "outlet": "newcivilengineer.com",
+              "date": "2026-12-03",
+              "tier": "S2",
+              "note": "",
+              "from_feed": false
+            }
+          ]
         }
       ]
     },
     "haleu": {
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "observations": {
         "haleu_capacity": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": 0.9, \"unit\": \"톤/년 (실제 가동 기준)\", \"period\": \"2026-07\", \"note\": \"12톤/년 상업capa 목표(2029년 신규capa 최초 가동) 변동 없음. 신규 capa 달성 발표 없음. 11-18 재확인\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -11821,14 +11951,14 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": 0.9, \"unit\": \"톤/년 (실제 가동 기준)\", \"period\": \"2026-07\", \"note\": \"12톤/년 상업capa 목표(2029년 신규capa 최초 가동) 변동 없음. 신규 capa 달성 발표 없음. 12-07 투자자의 날(Piketon)에서 추가 일정 공개 예정. 12-03 재확인\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": 0.9, \"unit\": \"톤/년 (실제 가동 기준)\", \"period\": \"2026-07\", \"note\": \"12톤/년 상업capa 목표(2029년 신규capa 최초 가동) 변동 없음. 기존 16-원심분리기 데모캐스케이드에서 상업 HALEU 판매 개시(11-05 Q3 실적발표, 신규 사실 아님). 신규capa 달성 발표 없음. 12-07 투자자의 날(Piketon)에서 추가 일정 공개 예정. 12-04 재확인\"}"
           }
         ],
         "competitor_haleu": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": 0, \"unit\": \"개사 (상업 HALEU 생산 개시)\", \"period\": \"2026-11\", \"note\": \"General Matter(Paducah, LEU 라이선스 NRC 심사 중, HALEU 변경신청 2027년 예정), Urenco USA(미국 내 HALEU 라이선스 미취득·목표 2030년대 초), Orano USA(Project IKE, LEU 목표, NRC 심사완료 목표 2027-06) 모두 변동 없음. 11-16 Urenco(영국 본사)-Blykalla HALEU 공급계약은 영국 Capenhurst 설비 기준(가동목표 2031년)으로 상업생산 개시 아님. 상업 HALEU 생산개시 0건 그대로. 11-18 재확인\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -11883,14 +12013,14 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": 0, \"unit\": \"개사 (상업 HALEU 생산 개시)\", \"period\": \"2026-12\", \"note\": \"General Matter(Paducah, LEU 라이선스 NRC 심사 중, HALEU 변경신청 2027년 예정), Urenco USA(LEU+ 상업생산 중이나 HALEU 미취득, 목표 2030년대 초), Orano USA(Project IKE, LEU 목표, 가동목표 2031년) 모두 변동 없음. 상업 HALEU 생산개시 0건 그대로. 12-03 재확인\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": 0, \"unit\": \"개사 (상업 HALEU 생산 개시)\", \"period\": \"2026-12\", \"note\": \"General Matter(Paducah, LEU 라이선스 NRC 심사 중, NRC 심사완료 목표 2028-04로 확인, HALEU 변경신청 2027년 예정), Urenco USA(HALEU 라이선스 미취득, 목표 2030년대 초), Orano USA(Project IKE, LEU 목표, 가동목표 2031년) 모두 변동 없음. 2026-12-03 BAAJA 서명으로 NRC 착공전 면허완화 등 규제지형 변화 가능성 있으나 경쟁사 일정단축 공식 발표는 아직 없음. 상업 HALEU 생산개시 0건 그대로. 12-04 재확인\"}"
           }
         ],
         "doe_award": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": \"옵션1c(21개월, HALEU 생산 포함) 행사 여부 여전히 미확인. DOE가 FY2027 예산안에 기존 HALEU Operation Contract 캐스케이드 운영자금을 반영하지 않았고 추가 옵션 행사 의사가 없다는 입장에서 변동 없음(10-Q 재확인). 별도 900M 상업전환 태스크오더(+옵션 최대 1.7억달러)는 유효\", \"unit\": \"정성\", \"period\": \"2026-09-30\", \"note\": \"신규 8-K 확인 안됨. 11-18 재확인\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -11945,14 +12075,14 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": \"옵션1c(21개월, HALEU 생산 포함) 행사 여부 여전히 미확인. DOE FY2027 예산안 미반영 입장 변동 없음(Option 1b만 기행사, 9/30 만료·완료). Piketon 장기리스 연장 시한 2026-12-31 임박 — DOE는 체결 의무 없음. 별도 900M 상업전환 태스크오더(+옵션 최대 1.7억달러)는 유효\", \"unit\": \"정성\", \"period\": \"2026-09-30\", \"note\": \"신규 8-K 확인 안됨. 12-07 투자자의 날에서 추가 일정 공개 예정. 12-03 재확인\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": \"옵션1c(21개월, HALEU 생산 포함) 행사 여부 여전히 미확인. DOE FY2027 예산안 미반영 입장 변동 없음(Option 1b만 기행사, 9/30 만료·완료). Piketon 장기리스 연장 시한 2026-12-31 임박 — DOE는 체결 의무 없음. 별도 900M 상업전환 태스크오더(+옵션 최대 1.7억달러)는 유효\", \"unit\": \"정성\", \"period\": \"2026-09-30\", \"note\": \"신규 8-K 확인 안됨. 12-07 투자자의 날에서 추가 일정 공개 예정. 12-04 재확인\"}"
           }
         ],
         "leu_backlog": [
-          {
-            "date": "2026-11-18",
-            "last_seen": "2026-11-18",
-            "value": "{\"value\": 62, \"unit\": \"억달러 (LEU 세그먼트 백로그)\", \"period\": \"2026Q3\", \"note\": \"2026-09-30 기준 62억달러에서 변동 없음(다음 분기 실적 미발표). 전사 contingent LEU+HALEU 매출약정 54억달러 중 신규capa向 고객계약·약정 총액 5.4B달러(Oklo 포함, 11-13 기존 수치와 동일) 재확인. 11-17 주가 하락은 JPMorgan·TD Cowen 목표가 하향(각각 120→100, 120→115)에 따른 것으로 펀더멘털 변화 아님. 11-18 재확인\"}"
-          },
           {
             "date": "2026-11-19",
             "last_seen": "2026-11-19",
@@ -12007,6 +12137,11 @@
             "date": "2026-12-03",
             "last_seen": "2026-12-03",
             "value": "{\"value\": 62, \"unit\": \"억달러 (LEU 세그먼트 백로그)\", \"period\": \"2026Q3\", \"note\": \"2026-09-30 기준 62억달러에서 변동 없음(다음 분기 실적 미발표). 12-03 재확인\"}"
+          },
+          {
+            "date": "2026-12-04",
+            "last_seen": "2026-12-04",
+            "value": "{\"value\": 62, \"unit\": \"억달러 (LEU 세그먼트 백로그)\", \"period\": \"2026Q3\", \"note\": \"2026-09-30 기준 62억달러에서 변동 없음(다음 분기 실적 미발표). 12-04 재확인\"}"
           }
         ],
         "DOE 태스크오더 규모": [

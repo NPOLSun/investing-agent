@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-11 07:30 KST",
+  "asof": "2026-12-11 16:30 KST",
   "date": "2026-12-11",
-  "market": "us",
+  "market": "kr",
   "prices": {
     "VICR": {
       "ticker": "VICR",
@@ -39,53 +39,53 @@
       "ticker": "298040",
       "name": "효성중공업",
       "market": "KR",
-      "price": 2123000,
-      "change_pct": -3.02,
-      "volume_ratio": 0.59,
+      "price": 2188000,
+      "change_pct": 3.06,
+      "volume_ratio": 0.7,
       "market_cap": null
     },
     "267260": {
       "ticker": "267260",
       "name": "HD현대일렉트릭",
       "market": "KR",
-      "price": 507000,
-      "change_pct": -6.8,
-      "volume_ratio": 0.66,
+      "price": 531000,
+      "change_pct": 4.73,
+      "volume_ratio": 0.74,
       "market_cap": null
     },
     "006110": {
       "ticker": "006110",
       "name": "삼아알미늄",
       "market": "KR",
-      "price": 52300,
-      "change_pct": -1.32,
-      "volume_ratio": 0.83,
+      "price": 54600,
+      "change_pct": 4.4,
+      "volume_ratio": 1.89,
       "market_cap": null
     },
     "440110": {
       "ticker": "440110",
       "name": "파두",
       "market": "KR",
-      "price": 31200,
-      "change_pct": -3.26,
-      "volume_ratio": 0.46,
+      "price": 32850,
+      "change_pct": 5.29,
+      "volume_ratio": 1.37,
       "market_cap": null
     },
     "043260": {
       "ticker": "043260",
       "name": "성호전자",
       "market": "KR",
-      "price": 19800,
-      "change_pct": -4.12,
-      "volume_ratio": 0.32,
+      "price": 20400,
+      "change_pct": 3.03,
+      "volume_ratio": 0.72,
       "market_cap": null
     },
     "122640": {
       "ticker": "122640",
       "name": "예스티",
       "market": "KR",
-      "price": 23950,
-      "change_pct": -3.82,
+      "price": 24050,
+      "change_pct": 0.42,
       "volume_ratio": 0.5,
       "market_cap": null
     },
@@ -93,9 +93,9 @@
       "ticker": "034020",
       "name": "두산에너빌리티",
       "market": "KR",
-      "price": 49650,
-      "change_pct": 0.0,
-      "volume_ratio": 0.51,
+      "price": 49950,
+      "change_pct": 0.6,
+      "volume_ratio": 0.72,
       "market_cap": null
     }
   }

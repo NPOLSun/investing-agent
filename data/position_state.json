@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0",
-    "last_run": "2026-12-14"
+    "last_run": "2026-12-15"
   },
   "positions": {
     "point-of-load": {
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "observations": {
         "royalty_revenue": [
           {
@@ -31,6 +31,11 @@
             "date": "2026-12-14",
             "last_seen": "2026-12-14",
             "value": "{\"value\": \"1차 사건(337-TA-1370) 배제명령 확정·시행중, Foxconn 라이선스 인정 쟁점은 연방순회항소법원 판결 대기(구두변론 2026-11-03 종료, 판결 예상 2027-02~05, 변동없음); 2차 사건(337-TA-1484, 2026-01-12 제소·2026-02-11 개시, 피고 Delta·Infineon·Luxshare·MPS·Flex·Celestica·Quanta·Foxconn·Ingrasys) ALJ 최종판정(위반여부) 기한 2027-05-20, 전체 target date 2027-09-20; 3차 사건(337-TA-1526, 2026-10-09 개시, 20개 피고) target date 아직 공식 설정 미확인\", \"unit\": \"status\", \"period\": \"2026-12-14\", \"note\": \"K2가 지칭하는 '2027년 2차 ITC'는 337-TA-1484(target date 2027-09-20)로 확인됨 - 이전 기록이 2차·3차 사건을 1526 하나로 혼동해 기재했던 부분을 정정. 1484의 institution·target date 출처는 2026-02~03월 USITC 문서로 신규 뉴스 아님. 금주(12/14 기준) 양쪽 사건 모두 새 판정·절차 변동 없음\"}"
+          },
+          {
+            "date": "2026-12-15",
+            "last_seen": "2026-12-15",
+            "value": "{\"value\": \"1차 사건(337-TA-1370) 배제명령 확정·시행중, Foxconn 라이선스 인정 쟁점은 연방순회항소법원 판결 대기(구두변론 2026-11-03 종료, 판결 예상 2027-02~05, 변동없음); 2차 사건(337-TA-1484) target date 2027-09-20 재확인, evidentiary hearing 2027-01 예정; 3차 사건(337-TA-1526) target date 미확정\", \"unit\": \"status\", \"period\": \"2026-12-15\", \"note\": \"12/14 기록과 비교해 실질 변동 없음. evidentiary hearing 일정은 2026-03 USITC 문서 기준으로 신규 뉴스 아님\"}"
           }
         ],
         "nvidia_reference": [
@@ -108,7 +113,7 @@
       ]
     },
     "optical-material": {
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "observations": {
         "optical_growth": [
           {
@@ -200,6 +205,27 @@
             "last_seen": "2026-12-14",
             "value": "-7.1% (Wall Street Zen Hold 강등)"
           }
+        ],
+        "Glass Innovations 매출 YoY": [
+          {
+            "date": "2026-12-15",
+            "last_seen": "2026-12-15",
+            "value": "-3%"
+          }
+        ],
+        "Glass Innovations 순이익 YoY": [
+          {
+            "date": "2026-12-15",
+            "last_seen": "2026-12-15",
+            "value": "-10%"
+          }
+        ],
+        "매출액": [
+          {
+            "date": "2026-12-15",
+            "last_seen": "2026-12-15",
+            "value": "$1,506M (2026Q3)"
+          }
         ]
       },
       "open_flags": [
@@ -244,11 +270,37 @@
               "from_feed": false
             }
           ]
+        },
+        {
+          "signal": "Glass Innovations 매출 역성장 전환",
+          "level": "YELLOW",
+          "first_seen": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "count": 1,
+          "summary": "2026Q3 실적(2026-10-27 발표)에서 Glass Innovations 세그먼트 매출이 전년동기 대비 3% 감소($1,506M), 순이익은 10% 감소했다. 메모리 가격 하락에 따른 TV(-4%)·노트북/휴대기기(-20%) 수요 약화가 원인으로, K5 문구('Glass Innovations 매출 역성장 전환')에 문자 그대로 해당하는 사실이나 발표 후 7주가 지난 기존 공개 정보이며 이번 점검 주간 동안 발생한 새 뉴스는 아니다. 추적 지표 목록에 Glass Innovations 지표가 선언되어 있지 않아 이전 점검 사이클에서 별도로 보고되지 않았던 것으로 보인다.",
+          "sources": [
+            {
+              "url": "https://investor.corning.com/news-and-events/news/news-details/2026/Corning-Delivers-Outstanding-Third-Quarter-Results1/default.aspx",
+              "outlet": "investor.corning.com",
+              "date": "2026-10-27",
+              "tier": "S1",
+              "note": "",
+              "from_feed": false
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/0000024741/000002474126000273/glw-20261027xex99xq32026.htm",
+              "outlet": "sec.gov",
+              "date": "2026-10-27",
+              "tier": "S1",
+              "note": "",
+              "from_feed": false
+            }
+          ]
         }
       ]
     },
     "haleu": {
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "observations": {
         "haleu_capacity": [
           {
@@ -374,6 +426,13 @@
             "last_seen": "2026-12-14",
             "value": "450명"
           }
+        ],
+        "GL 115D 만료일": [
+          {
+            "date": "2026-12-15",
+            "last_seen": "2026-12-15",
+            "value": "2026-12-18 → 2027-06-18"
+          }
         ]
       },
       "open_flags": [
@@ -406,7 +465,7 @@
       ]
     },
     "smr-developer": {
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "observations": {
         "nrc_permit": [
           {
@@ -418,6 +477,11 @@
             "date": "2026-12-14",
             "last_seen": "2026-12-14",
             "value": "{\"value\": \"취득\", \"unit\": \"permit_status\", \"period\": \"2026-11-09\", \"note\": \"변동 없음(2026-12-14 재확인). Seadrift(Long Mott) 4기 건설허가 유지, 추가 진전·후퇴 없음.\"}"
+          },
+          {
+            "date": "2026-12-15",
+            "last_seen": "2026-12-15",
+            "value": "{\"value\": \"취득\", \"unit\": \"permit_status\", \"period\": \"2026-11-09\", \"note\": \"변동 없음(2026-12-15 재확인). Seadrift(Long Mott) 4기 건설허가 유지, 추가 진전·후퇴 없음.\"}"
           }
         ],
         "dow_fid": [
@@ -430,6 +494,11 @@
             "date": "2026-12-14",
             "last_seen": "2026-12-14",
             "value": "{\"value\": \"미도달 — 예비투자결정 2027년, 최종투자결정은 그 수개월 후(2028년 추정)\", \"unit\": \"status\", \"period\": \"2026-12-12\", \"note\": \"CEO Clay Sell 금주 발언(언론 종합 보도, 1차 출처 미확인). 기존 Reuters(12/8) 보도와 일치. K2 임계치(2029년 이후)보다 이른 경로 유지 중이며 변화 없음.\"}"
+          },
+          {
+            "date": "2026-12-15",
+            "last_seen": "2026-12-15",
+            "value": "{\"value\": \"미도달 — 예비투자결정 2027년, 최종투자결정은 그 수개월 후(2028년 추정)\", \"unit\": \"status\", \"period\": \"2026-12-12\", \"note\": \"변동 없음(2026-12-15 재확인). 신규 보도 없음. K2 임계치(2029년 이후)보다 이른 경로 유지.\"}"
           }
         ],
         "cash_runway": [
@@ -442,6 +511,11 @@
             "date": "2026-12-14",
             "last_seen": "2026-12-14",
             "value": "{\"value\": 1558.4, \"unit\": \"백만달러 (현금+단기투자, 2026Q3말)\", \"period\": \"2026Q3\", \"note\": \"2026-12-14 확인 결과 Q3 이후 신규 10-Q·증자 공시 없음. 12월 중 발견된 S-1/A 문서들은 모두 2026년 4월 IPO 당시 등록분(최종 S-1/A 2026-04-20)으로, 신규 희석 이벤트 아님 — K5 해당 없음.\"}"
+          },
+          {
+            "date": "2026-12-15",
+            "last_seen": "2026-12-15",
+            "value": "{\"value\": 1558.4, \"unit\": \"백만달러 (현금+단기투자, 2026Q3말)\", \"period\": \"2026Q3\", \"note\": \"2026-12-15 재확인 결과 신규 10-Q·증자 공시 없음. 신규 희석 이벤트 없음 — K5 해당 없음.\"}"
           }
         ],
         "competitor_first": [
@@ -454,6 +528,11 @@
             "date": "2026-12-14",
             "last_seen": "2026-12-14",
             "value": "{\"value\": 0, \"unit\": \"상업운전 도달 경쟁사 수\", \"period\": \"2026-12\", \"note\": \"Kairos Hermes 완공시한 NRC가 2029-04-30로 공식 연장(공사는 비핵 시범공정 지연으로 2028년 완공 목표). TerraPower Natrium은 Bechtel 이탈 후 EPC 재입찰 중이나 2030년 완공·2031년 가동 목표 유지. Oklo Aurora는 여전히 사전신청(pre-application) 단계(NRC와 12/8, 12/10 회의). NuScale은 유일한 해외 고객이던 루마니아 RoPower에서 퇴출(12/9~10, 기보고). 전원 상업운전 미도달.\"}"
+          },
+          {
+            "date": "2026-12-15",
+            "last_seen": "2026-12-15",
+            "value": "{\"value\": 0, \"unit\": \"상업운전 도달 경쟁사 수\", \"period\": \"2026-12\", \"note\": \"2026-12-15 재확인. TerraPower(Bechtel 이탈 후 EPC 재입찰, 2031 가동 목표 유지), Kairos Hermes(완공시한 2029-04), Oklo·BWXT 사전/초기 단계, NuScale(현금 $1.9B 확보·Doosan 제작계약 체결했으나 유일 해외고객 RoPower에서는 퇴출 유지) — 전원 상업운전 미도달.\"}"
           }
         ],
         "trisox": [
@@ -466,6 +545,11 @@
             "date": "2026-12-14",
             "last_seen": "2026-12-14",
             "value": "{\"value\": \"상업생산 전(건설중), 2028년초 목표\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"TX-1(오크리지) 건물 본구조체는 2026년 중 완공된 것으로 확인. 11/12 10-Q상 설계변경·공급망·조달 지연 공시는 기존 open flag와 동일 사안이며 추가 악화 신호는 확인되지 않음.\"}"
+          },
+          {
+            "date": "2026-12-15",
+            "last_seen": "2026-12-15",
+            "value": "{\"value\": \"상업생산 전(건설중), 2028년초 목표\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"2026-12-15 재확인. 11/12 10-Q상 공시된 설계변경·공급망·조달 지연(기존 open flag) 외 추가 악화 신호 없음.\"}"
           }
         ],
         "주가_IPO대비": [
@@ -1270,6 +1354,11 @@
           "date": "2026-12-14",
           "last_seen": "2026-12-14",
           "value": "MSFT ~$170-175B(공급망 지연으로 ~$5B 조정, 수요둔화 아님) / AMZN ~$220B(유지~상향) / META $135-145B(상향) / GOOGL $195-205B(유지) — 공식 가이던스 2곳 이상 하향 없음, L1 미충족"
+        },
+        {
+          "date": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "value": "변동 없음 — 금주 신규 공식 가이던스 하향 사례 미확인 (L1 미충족, 2026-12-14 관측과 동일)"
         }
       ],
       "네오클라우드/전문 데이터센터 개발사 capex 전망(BI, 2027-2030 누적)": [
@@ -1311,6 +1400,11 @@
           "date": "2026-12-14",
           "last_seen": "2026-12-14",
           "value": "표준 대형 전력용 30~36개월, EHV급 최대 60개월 — 3년 이하 전환 신호 없음(변동 없음)"
+        },
+        {
+          "date": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "value": "변동 없음 — 3년 이하 전환 신호 없음"
         }
       ],
       "SMR 착공 현황": [
@@ -1328,6 +1422,11 @@
           "date": "2026-12-14",
           "last_seen": "2026-12-14",
           "value": "Natrium·Kairos Hermes 2 착공 완료, Seadrift는 건설허가 취득 단계(미착공) — L4 트리거 아님(변동 없음)"
+        },
+        {
+          "date": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "value": "변동 없음 — L4 트리거 아님"
         }
       ],
       "BI 2027-2030 네오클라우드/전문 데이터센터 개발사 capex 전망": [
@@ -1440,6 +1539,41 @@
           "date": "2026-12-14",
           "last_seen": "2026-12-14",
           "value": "페이지 콘텐츠 수집 실패(JS 렌더링)로 신규 사실 확인 불가"
+        }
+      ],
+      "미국 텍사스 데이터센터 착공 리스크(ERCOT 그리드 감사)": [
+        {
+          "date": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "value": "ERCOT가 Batch Zero 상호접속 심사에서 18건/11.2GW 제외(증빙 부족), 신청 429건 중 67%(286건)가 확정 고객 없음. Rowan Digital Infrastructure $4.2B/400MW 'Project Stampede' 중단(PUC 심리 2027-02 예정), Nscale $45B West Virginia 프로젝트 중단에 이어 두 번째 대형 중단 사례 — L2 2개 분기 연속 감소 요건은 아직 미충족이나 하방 리스크 누적"
+        }
+      ],
+      "ERCOT Batch Zero 제외 규모": [
+        {
+          "date": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "value": "18건 / 11.2GW (362건 중)"
+        }
+      ],
+      "텍사스 제안 데이터센터 중 확정 고객 없는 비율": [
+        {
+          "date": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "value": "286/429건 (67%), 수요기준 61%"
+        }
+      ],
+      "텍사스 제안 데이터센터 총 신청용량 vs 역대 피크수요": [
+        {
+          "date": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "value": "177.4GW vs 91.1GW"
+        }
+      ],
+      "Rowan Project Stampede 규모": [
+        {
+          "date": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "value": "400MW, 약 $4.2B"
         }
       ]
     },
@@ -1569,8 +1703,42 @@
             "from_feed": false
           }
         ]
+      },
+      {
+        "signal": "L2. 미국 데이터센터 신규 착공 건수 2개 분기 연속 감소 (관련 선행지표 - 텍사스 그리드 감사발 프로젝트 보류 확산)",
+        "level": "YELLOW",
+        "first_seen": "2026-12-15",
+        "last_seen": "2026-12-15",
+        "count": 1,
+        "summary": "ERCOT가 애벗 주지사 지시에 따른 전력망 감사 결과 Batch Zero 상호접속 심사에서 토지·설비·전력계약 증빙 부족을 이유로 362건 중 18건(11.2GW)을 제외했고, 429건의 신청(총 177.4GW, ERCOT 역대 피크수요 91.1GW의 거의 2배) 중 286건(67%, 수요기준 61%)이 아직 확정 수요처(계약)가 없는 것으로 나타났다. 같은 감사 여파로 Rowan Digital Infrastructure가 텍사스 템플 소재 40억 달러대 400MW 'Project Stampede'를 그리드 재분류 관련 PUC 심리(2027-02 예정)까지 중단했으며, 이는 Nscale의 웨스트버지니아 $45B 프로젝트 중단에 이어 며칠 사이 두 번째 대형 프로젝트 중단 사례다.",
+        "sources": [
+          {
+            "url": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
+            "outlet": "Bloomberg",
+            "date": "2026-12-11",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://news.bloomberglaw.com/artificial-intelligence/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit",
+            "outlet": "Bloomberg Law",
+            "date": "2026-12-13",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.theenergymag.com/news/market-news/ercot-cut-large-load-audit-data-center",
+            "outlet": "The Energy Mag",
+            "date": "2026-12-10",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          }
+        ]
       }
     ],
-    "last_checked": "2026-12-14"
+    "last_checked": "2026-12-15"
   }
 }

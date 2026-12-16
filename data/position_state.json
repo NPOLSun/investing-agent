@@ -709,7 +709,7 @@
       ]
     },
     "hyosung-transformer": {
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "observations": {
         "operating_margin": [
           {
@@ -835,6 +835,55 @@
             "last_seen": "2026-12-15",
             "value": "2026-12-24"
           }
+        ],
+        "총 투자금액": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "5,919억원"
+          }
+        ],
+        "변압기 신공장 투자/완공": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "2,655억원 / 2029년 6월"
+          }
+        ],
+        "변압기 생산능력 증분": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "연 최대 100대"
+          }
+        ],
+        "발전기 신공장 투자/완공": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "2,147억원 / 2029년 3월"
+          }
+        ],
+        "발전기 생산능력": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "4.5GW → 8GW"
+          }
+        ],
+        "미국 투자": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "1,117억원 (복합사업장, 배전기기·고압차단기)"
+          }
+        ],
+        "HD현대일렉트릭 총 생산능력(추정)": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "578~588대 → 678~688대 (+17%)"
+          }
         ]
       },
       "open_flags": [
@@ -867,7 +916,7 @@
       ]
     },
     "hd-hyundai-electric": {
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "observations": {
         "operating_margin": [
           {
@@ -881,6 +930,41 @@
             "date": "2026-12-11",
             "last_seen": "2026-12-11",
             "value": "{\"value\": 88.43, \"unit\": \"억달러\", \"period\": \"2026Q3\", \"note\": \"전분기 대비 +4.2%. 북미 초고압변압기·배전기기 수주 호조. 실적 발표일 2026-10-27, 7일 이내 뉴스 아님 — 관측치만 갱신\"}"
+          }
+        ],
+        "총 투자금액": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "5,919억원"
+          }
+        ],
+        "변압기 신공장": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "2,655억원 · 2029.06 완공 · 연 최대 100대 증설"
+          }
+        ],
+        "발전기 신공장": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "2,147억원 · 2029.03 완공 · 4.5GW → 8GW"
+          }
+        ],
+        "미국 투자": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "1,117억원 (배전기기·고압차단기, 부지인수 방식)"
+          }
+        ],
+        "증설 후 총 변압기 생산능력": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "578~688대 (기존 계획 대비 +약17%)"
           }
         ]
       },
@@ -949,7 +1033,7 @@
       "open_flags": []
     },
     "ssd-controller": {
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "observations": {
         "top_customer_share": [
           {
@@ -987,6 +1071,11 @@
             "date": "2026-12-15",
             "last_seen": "2026-12-15",
             "value": "{\"value\": \"샘플링 2026Q4 시작, 양산은 2027년 전망\", \"unit\": \"일정\", \"period\": \"2026-12 확인\", \"note\": \"Marvell Bravera SC6, 이전 관측 대비 변동 없음. 2027년 PCIe Gen6 서버 플랫폼용 양산 예정, 아직 양산 미도달 → K1 AND조건 여전히 미충족. 검색 자료 자체는 기존과 동일 출처(FMS 2026 발표 기반)\"}"
+          },
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "{\"value\": \"샘플링 2026Q4 시작, 양산 2027년 전망 (변동 없음)\", \"unit\": \"일정\", \"period\": \"2026-12-16 확인\", \"note\": \"Marvell Bravera SC6, 이전 관측 대비 변동 없음. 양산 미도달 → K1 AND조건 여전히 미충족\"}"
           }
         ],
         "essd_shipment": [
@@ -999,6 +1088,11 @@
             "date": "2026-12-15",
             "last_seen": "2026-12-15",
             "value": "{\"value\": \"4분기 성장세 지속 전망(증가 속도는 둔화), 북미 CSP 수요전망 상향\", \"unit\": \"정성적 전망\", \"period\": \"2026Q4 전망(TrendForce)\", \"note\": \"자료일자 2026-09-21로 오래됨, 신규 뉴스 아님. QLC 수요 확대와 에이전틱 AI 트래픽이 성장 촉진 요인으로 언급됨. T1과 부합하는 방향이나 7일 이내 새 자료는 아님\"}"
+          },
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "{\"value\": \"eSSD가 2027년 낸드 비트수요의 48% 전망(JPM), SK하이닉스 eSSD 비중 67%→70%+ 전망, 삼성 AI인프라 SSD수요 예상 상회 언급\", \"unit\": \"정성적+비중(%)\", \"period\": \"2026-12-14~15 보도\", \"note\": \"소비자용 낸드 약세 vs eSSD 탄탄 - 수요 양극화. T1 구조적 증가 논리 뒷받침\"}"
           }
         ],
         "반도체 전체 수출(12/1~10, 관세청 확인)": [
@@ -1077,12 +1171,26 @@
             "last_seen": "2026-12-14",
             "value": "기준경로 대비 2027년 -15%, 2028년 -51% (실제 하락 발생치 아닌 전망 시나리오)"
           }
+        ],
+        "eSSD 낸드 비트수요 비중(2027 전망, JPM)": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "48%"
+          }
+        ],
+        "SK하이닉스 eSSD 매출비중": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "67%(2026Q4) → 70%+(2027 전망)"
+          }
         ]
       },
       "open_flags": []
     },
     "optical-align": {
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "observations": {
         "cpo_timeline": [
           {
@@ -1099,6 +1207,11 @@
             "date": "2026-12-15",
             "last_seen": "2026-12-15",
             "value": "{\"value\": 2028, \"unit\": \"연도\", \"period\": \"2026-12-15(ADST 자체 가이던스)\", \"note\": \"ADST 신공장(2027.6 준공목표, 연1200대 생산능력) 가동 후 2028년부터 CPO 양산 장비 수주 본격화 전망. 기존 SemiAnalysis 외부전망(2026-06) 2028~2029와 동일 범위 유지 — K5 미해당\"}"
+          },
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "{\"value\": 2028, \"unit\": \"연도\", \"period\": \"2026-12-16(ADST 가이던스 재확인)\", \"note\": \"신공장 2027.6 준공 후 2028년 CPO 양산 수주 본격화 전망 — 변동 없음, K5(2029년 이후 지연) 미해당\"}"
           }
         ],
         "부당이득 추정액": [
@@ -1127,6 +1240,11 @@
             "date": "2026-12-15",
             "last_seen": "2026-12-15",
             "value": "{\"value\": 981, \"unit\": \"억원\", \"period\": \"2026-12-13\", \"note\": \"누적 수주잔고(작년이월분 포함). 신규수주 876억 중 CPO 423억(48%). 진행중 472억은 전년이월(105억) 대비 4.5배. 첫 관측치 — 추세 비교 불가\"}"
+          },
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "{\"value\": 981, \"unit\": \"억원\", \"period\": \"2026-12-13\", \"note\": \"12/16 다수 매체 재확인, 수치 변동 없음. 잔여 472억은 2026 예상매출(509억)의 93%에 해당\"}"
           }
         ],
         "diluted_shares": [
@@ -1141,6 +1259,11 @@
             "date": "2026-12-15",
             "last_seen": "2026-12-15",
             "value": "{\"value\": \"1570~1625\", \"unit\": \"억원\", \"period\": \"2027(증권가 추정, 2026-12-15 보도)\", \"note\": \"ADST 단독 매출 추정, 2026 추정(509억)의 약 3배. 메모상 대신증권 연결기준 추정(2026:2724억→2028:12977억)과 범위가 달라 연결 전체 vs ADST 단독 여부 확인 필요 — 실제 진척치 아닌 추정 baseline\"}"
+          },
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "{\"value\": \"1570~1625\", \"unit\": \"억원\", \"period\": \"2027(유진투자/메리츠 추정, 12/16 재확인)\", \"note\": \"수치 변동 없음, 12/15 관측치와 동일\"}"
           }
         ],
         "누적 수주잔고": [
@@ -1169,6 +1292,41 @@
             "date": "2026-12-15",
             "last_seen": "2026-12-15",
             "value": "472억원 (작년말 이월 105억원 → 4.5배)"
+          }
+        ],
+        "누적_수주잔고": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "981억원"
+          }
+        ],
+        "올해_신규수주": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "876억원"
+          }
+        ],
+        "CPO_비중": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "423억원(48%)"
+          }
+        ],
+        "잔여물량": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "472억원"
+          }
+        ],
+        "잔여물량_대비_2026예상매출비율": [
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "93% (472억/509억)"
           }
         ]
       },
@@ -1211,30 +1369,38 @@
           "signal": "A1. 실제 CPO 양산 장비 수주 공시",
           "level": "YELLOW",
           "first_seen": "2026-12-15",
-          "last_seen": "2026-12-15",
-          "count": 1,
-          "summary": "ADS테크(ADST)가 2026-12-13 기준 국내외 55개 고객사로부터 305건, 누적 981억원(작년 이월분 포함) 수주를 확보했다고 보도됨. 올해 신규 수주 876억원 중 CPO 관련 장비가 423억원(약 48%)을 차지하며, 진행 중 물량 472억원은 작년말 이월 주문(105억원)의 약 4.5배. 다만 회사 측은 CPO 시제품을 5개 고객사와 개발 중이며 '본격적인 양산 장비 수주'는 2027년 6월 신공장 준공 이후 2028년부터로 기대한다고 밝혀, 현재 423억원이 완전한 양산 공급 확정 단계인지는 불명확함.",
+          "last_seen": "2026-12-16",
+          "count": 2,
+          "summary": "12/16 헤럴드경제·서울경제·SENTV·네이트 등 다수 매체가 ADS테크(ADST)의 수주 현황(12/13 기준 누적 981억원, 올해 신규 876억 중 CPO 423억=48%, 잔여물량 472억)을 재보도했다. 새로 확인된 수치는 잔여 수주물량 472억원이 증권가의 2026년 예상 매출(509억원)의 93%에 해당한다는 점으로, 올해 매출 가시성이 높다는 근거다. 다만 이는 12/13~15에 이미 공시·보도된 동일 사실의 추가 매체 확산이며 새로운 수주 이벤트는 아니다.",
           "sources": [
             {
-              "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029073",
-              "outlet": "내외경제TV",
-              "date": "2026-12-15",
+              "url": "https://biz.heraldcorp.com/article/10970927",
+              "outlet": "헤럴드경제",
+              "date": "2026-12-16",
               "tier": "S2",
               "note": "",
               "from_feed": false
             },
             {
-              "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=11969",
-              "outlet": "리드경제",
-              "date": "2026-12-15",
+              "url": "https://www.sentv.co.kr/article/view/sentv202612160066",
+              "outlet": "SEN TV",
+              "date": "2026-12-16",
               "tier": "S2",
               "note": "",
               "from_feed": false
             },
             {
-              "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=106276",
-              "outlet": "우먼타임스",
-              "date": "2026-12-15",
+              "url": "https://m.sedaily.com/article/20127281",
+              "outlet": "서울경제",
+              "date": "2026-12-16",
+              "tier": "S2",
+              "note": "",
+              "from_feed": false
+            },
+            {
+              "url": "https://m.news.nate.com/view/20261216n17763",
+              "outlet": "네이트뉴스(스포탈코리아)",
+              "date": "2026-12-16",
               "tier": "S2",
               "note": "",
               "from_feed": false
@@ -1244,7 +1410,7 @@
       ]
     },
     "power-generation": {
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "observations": {
         "energy_opm": [
           {
@@ -1289,6 +1455,11 @@
             "date": "2026-12-15",
             "last_seen": "2026-12-15",
             "value": "{\"value\": \"시공사 재입찰 절차 진행 중 (6개사 사전설명회, 2027년 4월 건설허가 신청 목표, 2027년 7월까지 신규 시공사 계약 목표)\", \"unit\": \"\", \"period\": \"2026-12\", \"note\": \"12/10 한수원 사전설명회(삼성물산·현대건설·GS건설·대우건설·DL이앤씨·두산에너빌리티 6개사 참석) 보도의 추가 상세 확인. 기존 12/11·12/14 관측과 동일 사건으로 레벨 변화 없음(이미 RED 반영됨). 기자재공급계약(5.6조원)은 시공계약과 별개로 유지. 자료 기준일 2026-12-10\"}"
+          },
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "{\"value\": \"시공사 재입찰 절차 진행 중, 신규 시공사 미확정 (변화 없음)\", \"unit\": \"\", \"period\": \"2026-12\", \"note\": \"12/16 재확인 결과 12/15 관측과 동일 사건, 레벨 변화 없음. 한수원 시공사 재선정 절차(6개사 사전설명회, 2027.4 건설허가 신청 목표) 및 기자재공급계약(5.6조원) 유지 상태 지속. 새로운 진전 없음(자료 기준일 2026-12-09~11).\"}"
           }
         ],
         "기자재 공급계약": [
@@ -1487,7 +1658,7 @@
       ]
     },
     "hpa-equipment": {
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "observations": {
         "hpsp_hpa_revenue": [
           {
@@ -1504,6 +1675,11 @@
             "date": "2026-12-15",
             "last_seen": "2026-12-15",
             "value": "{\"value\": 516, \"unit\": \"억원(HPSP 전체매출, 2026Q3 확정실적)\", \"period\": \"2026Q3\", \"note\": \"2026Q4 실적 미발표. KB증권 등 추정치는 매출 1244억원(+136% YoY)이나 이는 애널리스트 전망치일 뿐 확정 공시 아님. 확정 기준 변화 없음\"}"
+          },
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "{\"value\": 516, \"unit\": \"억원(HPSP 전체매출, 2026Q3 확정실적)\", \"period\": \"2026Q3\", \"note\": \"HPSP 2026Q4 실적 아직 미발표(증권사 추정치만 존재). 전회(2026-12-15) 대비 변화 없음\"}"
           }
         ],
         "lawsuit": [
@@ -1521,6 +1697,11 @@
             "date": "2026-12-15",
             "last_seen": "2026-12-15",
             "value": "{\"value\": \"본안 미선고, 선고기일 2027-01-21 유지\", \"unit\": \"\", \"period\": \"2026-12\", \"note\": \"2026-11-26 변론종결 이후 신규 절차 진행 없음. 별도 트랙인 '027특허 심결취소소송(대법원 심리불속행 기각, 2026-11-19 확정)도 재확인했으나 이미 기록된 건으로 신규 아님. K1/A1 트리거 없음\"}"
+          },
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "{\"value\": \"본안 미선고, 선고기일 2027-01-21 유지\", \"unit\": \"\", \"period\": \"2026-12\", \"note\": \"2026-11-26 변론종결 이후 신규 절차 진행 보도 없음. 예스티가 12/15~16일 신한투자증권 후원 기관투자자 NDR 진행(3분기 실적·HPA/HPO 현황·2027 전망 다룸)했으나 소송 관련 신규 사실 없음. K1/A1 트리거 없음\"}"
           }
         ],
         "hpa_units": [
@@ -1538,6 +1719,11 @@
             "date": "2026-12-15",
             "last_seen": "2026-12-15",
             "value": "{\"value\": 3, \"unit\": \"대(누적 출하, 변동없음)\", \"period\": \"2026-11\", \"note\": \"파운드리75매/낸드125매/D램125매 3건 기존 확인분과 동일. 신규 추가 출하·수주 보도 없음\"}"
+          },
+          {
+            "date": "2026-12-16",
+            "last_seen": "2026-12-16",
+            "value": "{\"value\": 3, \"unit\": \"대(누적 출하, 변동없음)\", \"period\": \"2026-11\", \"note\": \"파운드리75매/낸드125매/D램125매 기존 확인분과 동일. 신규 출하·추가 수주 보도 없음\"}"
           }
         ],
         "customer_count": [
@@ -1553,7 +1739,7 @@
           },
           {
             "date": "2026-12-15",
-            "last_seen": "2026-12-15",
+            "last_seen": "2026-12-16",
             "value": "{\"value\": \"2~3곳(확인 불일치 지속)\", \"unit\": \"곳\", \"period\": \"2026-12\", \"note\": \"매체별 서술 불일치(총 2곳 vs 파운드리·낸드·D램 개별 고객) 지속, 회사 공식 확인 없음. 신규 고객사 확대 보도 없음\"}"
           }
         ],
@@ -1570,7 +1756,7 @@
           },
           {
             "date": "2026-12-15",
-            "last_seen": "2026-12-15",
+            "last_seen": "2026-12-16",
             "value": "{\"value\": 0, \"unit\": \"건\", \"period\": \"2026-12\", \"note\": \"글로벌 고객사 평가/협의 지속 보도만 있고 수주 확정 소식 없음. 전회와 동일\"}"
           }
         ]
@@ -1580,7 +1766,7 @@
   },
   "groups": {
     "us-transformer": {
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "observations": {
         "2027년 미국 상업부문 전력판매 YoY": [
           {
@@ -2030,6 +2216,11 @@
           "date": "2026-12-16",
           "last_seen": "2026-12-16",
           "value": "금일 신규 업데이트 없음, 2026-12-15 관측과 동일(L2/L3/L4 미충족)"
+        },
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "금일 신규 업데이트 없음 (L2/L3/L4 미충족, 기존 관측과 동일)"
         }
       ],
       "오라클向 엔비디아 배후 금융(보도)": [
@@ -2065,6 +2256,100 @@
           "date": "2026-12-16",
           "last_seen": "2026-12-16",
           "value": "최대 $80B (접근기간 2027~2028 Q3)"
+        }
+      ],
+      "오라클 고객 환불(수출통제발 계약파기)": [
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "$13.3B (유동부채 $6.5B + 비유동부채 $6.8B)"
+        }
+      ],
+      "엔비디아 대중국 AI칩 출하중단": [
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "4종(L20/RTX Pro 5000/RTX Pro 6000D 등), RTX Pro 5500 $35B+ 주문 영향권"
+        }
+      ],
+      "오라클向 엔비디아 배후 담보대출": [
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "$15.7B, 만기 2029-03-29, 금리 5.5%"
+        },
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "$15.7B (만기 2029-03-29, 금리 5.5%, 오라클 전체 공급업체금융의 약 63%)"
+        }
+      ],
+      "아마존/메타 칩대금 결제유예": [
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "아마존 최대 364일 / 메타 90일"
+        }
+      ],
+      "2025→2027 하이퍼스케일러+오라클 capex 증가 vs 영업현금흐름 증가": [
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "+$534B vs +$340B (Reuters/LSEG)"
+        },
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "+$534B vs +$340B"
+        }
+      ],
+      "미중 반도체 수출 협력": [
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "트럼프-시진핑 마이애미 만찬에서 '추가 수출 용의' 언급, 구체 품목·시기 미공개"
+        }
+      ],
+      "오라클 고객 환불 규모": [
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "$13.3B"
+        }
+      ],
+      "환불 세부(유동부채+비유동부채)": [
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "$6.5B + $6.8B"
+        }
+      ],
+      "출하 중단 대상 모델": [
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "4종 (L20, RTX Pro 5000, RTX Pro 6000D 등)"
+        }
+      ],
+      "영향권 주문 규모(RTX Pro 5500)": [
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "약 $35B, 300만장 이상(바이트댄스/알리바바/텐센트)"
+        }
+      ],
+      "아마존 칩대금 결제유예": [
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "최대 364일"
+        }
+      ],
+      "메타 칩대금 결제유예": [
+        {
+          "date": "2026-12-16",
+          "last_seen": "2026-12-16",
+          "value": "90일"
         }
       ]
     },
@@ -2257,6 +2542,132 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-stock-set-drop-third-193729714.html",
             "outlet": "Yahoo Finance",
             "date": "2026-12-15",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.techspot.com/news/114974-nvidia-offering-amazon-meta-buy-now-pay-later.html",
+            "outlet": "TechSpot",
+            "date": "2026-12-15",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          }
+        ]
+      },
+      {
+        "signal": "하이퍼스케일러 capex 수요/자금조달 관련 선행지표 — 수출통제 강화발 계약파기·환불 (L1 직접 트리거 아님)",
+        "level": "YELLOW",
+        "first_seen": "2026-12-16",
+        "last_seen": "2026-12-16",
+        "count": 1,
+        "summary": "오라클이 2026-11 발표된 미 AI칩 수출규정 강화로 더 이상 이행 불가능해진 고객 계약(주로 중국 관련)에 대해 약 133억 달러의 선수금을 환불한다고 공시했다. 유동부채 65억 달러, 비유동부채 68억 달러로 구성되며, 오라클 CFO는 일부 영향 고객과 규정 준수 신규계약(일부 더 유리한 조건)을 이미 체결했다고 언급했다. 오라클은 Big4(MSFT/GOOGL/AMZN/META)에 속하지 않아 L1 요건을 직접 충족하지는 않는다.",
+        "sources": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526497485/orcl-20261130.htm",
+            "outlet": "SEC EDGAR (Oracle 10-Q)",
+            "date": "2026-12-15",
+            "tier": "S1",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.gurufocus.com/news/9258453/oracle-orcl-refunds-133b-in-prepayments-amid-china-ai-chip-curbs",
+            "outlet": "GuruFocus",
+            "date": "2026-12-15",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://cxovoice.com/us-ai-chip-export-controls-oracle-to-refund-13-3bn-to-customers/",
+            "outlet": "CXOVoice",
+            "date": "2026-12-15",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.newsquawk.com/headlines/oracle-orcl-is-to-refund-about-usd-133bln-to-customers-after-abandoning-deals-due-to-new-us-ai-chip-export-restrictions-acording-to-ft",
+            "outlet": "Newsquawk (citing FT)",
+            "date": "2026-12-15",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          }
+        ]
+      },
+      {
+        "signal": "하이퍼스케일러/AI칩 공급망 수요 관련 선행지표 — 수출통제 강화로 엔비디아 대중국 AI칩 출하 중단 (L1 직접 트리거 아님)",
+        "level": "YELLOW",
+        "first_seen": "2026-12-16",
+        "last_seen": "2026-12-16",
+        "count": 1,
+        "summary": "미 상무부의 원격접속 규정 등 수출통제 강화에 따라 엔비디아가 기존에는 수출이 허용되던 L20, RTX Pro 5000, RTX Pro 6000D 등 4종의 중국向 AI칩 출하를 중단했고, 2027년 1분기 상용화 예정이던 RTX Pro 5500의 12월 소규모 선적도 취소했다. 바이트댄스·알리바바·텐센트가 300만장 이상(약 350억 달러 규모) 주문했던 제품이 영향권에 들었으며, 러트닉 상무장관의 12/17 상원 은행위 증언과 시점이 맞물려 있다.",
+        "sources": [
+          {
+            "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+            "outlet": "CNBC (citing Reuters)",
+            "date": "2026-12-15",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://trendforce.com/news/2026/12/15/news-nvidia-reportedly-halts-shipments-of-export-compliant-ai-chips-to-china-including-rtx-pro-5000",
+            "outlet": "TrendForce",
+            "date": "2026-12-15",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+            "outlet": "Tom's Hardware",
+            "date": "2026-12-15",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.rte.ie/news/business/2026/1215/1602957-nvidia-chip-exports/",
+            "outlet": "RTE",
+            "date": "2026-12-15",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          }
+        ]
+      },
+      {
+        "signal": "L1 관련 선행지표 — capex 자금조달 구조가 현금흐름에서 공급자(엔비디아) 신용으로 이동",
+        "level": "YELLOW",
+        "first_seen": "2026-12-16",
+        "last_seen": "2026-12-16",
+        "count": 1,
+        "summary": "엔비디아가 오라클에 157억 달러(2029-03-29 만기, 금리 5.5%, 오라클 전체 공급업체 금융 약정 250억 달러의 약 63%) 규모의 담보대출을, 아마존에는 칩 대금 최대 364일, 메타에는 90일 결제유예를 제공한 것으로 보도됐다. 이와 함께 엔비디아 매출채권회수기간(DSO)이 51일에서 64일로 늘었고, Reuters/LSEG 컨센서스 분석에 따르면 2027년까지 MS·알파벳·아마존·메타·오라클 합산 capex 증가분(+5,340억 달러)이 같은 기간 영업현금흐름 증가분(+3,400억 달러)을 초과할 전망이다.",
+        "sources": [
+          {
+            "url": "https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow",
+            "outlet": "Semafor",
+            "date": "2026-12-15",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-just-introduced-buy-now-164109138.html",
+            "outlet": "Yahoo Finance (citing FT)",
+            "date": "2026-12-15",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.thedailystar.net/business/organisation-news/news/ai-investment-boom-puts-big-techs-free-cash-flow-under-pressure-4230171",
+            "outlet": "The Daily Star (citing Reuters/LSEG)",
+            "date": "2026-12-16",
             "tier": "S2",
             "note": "",
             "from_feed": false

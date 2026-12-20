@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0",
-    "last_run": "2026-12-18"
+    "last_run": "2026-12-21"
   },
   "positions": {
     "point-of-load": {
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-21",
       "observations": {
         "royalty_revenue": [
           {
@@ -51,6 +51,11 @@
             "date": "2026-12-18",
             "last_seen": "2026-12-18",
             "value": "{\"value\": \"1차 사건(337-TA-1370) 배제명령 확정·시행중, Foxconn 라이선스 인정 쟁점은 연방순회항소법원 판결 대기(구두변론 2026-11-03 종료, 판결 예상 2027-02~05, 변동없음); 2차 사건(337-TA-1484) target date 2027-09-20 재확인, evidentiary hearing 2027-01 예정; 3차 사건(337-TA-1526, 20개 피고) target date 신규 확정 - ALJ가 설정한 19개월 target date에 대해 Commission이 재검토 거부(2026-12-15), 최종 target date 2028-12-31로 확정\", \"unit\": \"status\", \"period\": \"2026-12-18\", \"note\": \"1526의 target date가 이번에 처음 확정됨(기존 관측은 '미확정'). 다만 이는 절차적 일정 설정일 뿐 판정 결과가 아니므로 '무시할 것(소송 기일·절차 진행 뉴스)' 규칙에 따라 별도 finding 으로는 보고하지 않음. K2 가 지칭하는 '2027년 2차 ITC'는 여전히 1484(target date 2027-09-20)이며, 1526(target date 2028-12-31)은 별개의 3차 사건임.\"}"
+          },
+          {
+            "date": "2026-12-21",
+            "last_seen": "2026-12-21",
+            "value": "{\"value\": \"1차 사건(337-TA-1370/Fed. Cir. 25-1616) Foxconn 라이선스 인정 쟁점은 2026-11-03 구두변론 종료 후 연방순회항소법원 판결 대기 상태 지속 - 2026-12-20 기준 판결 미발표, 예상 시기(2027-02~05) 변동 없음; 2차 사건(337-TA-1484) evidentiary hearing 2027-01, target date 2027-09-20 재확인; 3차 사건(337-TA-1526) ALJ가 2026-11-13 설정한 target date(최종 initial determination 2028-01-13, 전체완료 목표 2028-05-15)가 검색에서 재확인됨\", \"unit\": \"status\", \"period\": \"2026-12-21\", \"note\": \"12/18 기록은 1526 target date를 2028-12-31로 기재했으나 금일 검색된 1차 자료(ALJ 2026-11-13 결정)는 2028-05-15로 나타남 - 두 수치 모두 2026-11월 중순 설정된 절차 일정이고 신규 판정 아님(소송 기일·절차 변동은 보고 대상 제외 규칙에 해당). 다음 점검 시 공식 USITC 문서로 재확인 필요. K1·K2 트리거 사건(25-1616, 1484)은 금주 변동 없음\"}"
           }
         ],
         "nvidia_reference": [
@@ -154,7 +159,7 @@
       ]
     },
     "optical-material": {
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-21",
       "observations": {
         "optical_growth": [
           {
@@ -369,7 +374,7 @@
       ]
     },
     "haleu": {
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-21",
       "observations": {
         "haleu_capacity": [
           {
@@ -396,6 +401,11 @@
             "date": "2026-12-18",
             "last_seen": "2026-12-18",
             "value": "{\"value\": \"96 캐스케이드(2033년까지) 목표 및 Oak Ridge $560M 증설 유지, 신규 톤수 수치 없음\", \"unit\": \"\", \"period\": \"2026-12-07\", \"note\": \"2026-12-17 관측과 동일, 변동없음. General Matter 신규 Paducah $216M 공장(기존 $215.6M과 사실상 동일) 및 Texas주 인센티브 $6.3M는 경쟁사 사안으로 이 지표(Centrus capa)와 무관\"}"
+          },
+          {
+            "date": "2026-12-21",
+            "last_seen": "2026-12-21",
+            "value": "{\"value\": \"96 캐스케이드(2033년까지) 목표 및 Oak Ridge $560M 증설 유지, 신규 톤수 수치 없음\", \"unit\": \"\", \"period\": \"2026-12-07\", \"note\": \"2026-12-18 관측과 동일, 변동없음\"}"
           }
         ],
         "competitor_haleu": [
@@ -423,6 +433,11 @@
             "date": "2026-12-18",
             "last_seen": "2026-12-18",
             "value": "{\"value\": \"0 (미국 내 상업 HALEU 생산 개시 업체 없음, 변동없음)\", \"unit\": \"업체수\", \"period\": \"2026-12-18\", \"note\": \"General Matter(Paducah NRC 신청·HALEU 증설용 수정신청 2027년 예정), Orano USA Project IKE(NRC 초안 EIS 2026-11 발표, 심사 진행 중), Urenco USA(미 HALEU 생산은 2030년대 초 목표 유지). 단, Urenco는 2026-11 영국 Capenhurst 설비에서 Blykalla(스웨덴 SEALER) 향 HALEU 농축 계약 체결 — 이는 미국 내 생산이 아니므로 K1(미국 독점 소멸) 해당 없음, 7일 기준으로도 구실적\"}"
+          },
+          {
+            "date": "2026-12-21",
+            "last_seen": "2026-12-21",
+            "value": "{\"value\": \"0 (미국 내 상업 HALEU 생산 개시 업체 없음, 변동없음)\", \"unit\": \"업체수\", \"period\": \"2026-12-21\", \"note\": \"General Matter Paducah 제조시설(2026-12-15, $215.6M, EIS comment 마감 2026-12-28, NRC 완료목표 2028-04, 가동목표 2029)·Orano Project IKE(NRC 초안EIS 2026-11-25 라이선싱 권고, 가동 아님, 공공comment 및 안전심사 잔존)·Urenco USA(HALEU 미국생산 2030년대초 목표) 모두 상업 HALEU 생산 미개시. Orano 초안EIS는 7일 기준 구실적(11/25), General Matter 건은 2026-12-18 관측과 동일 사안\"}"
           }
         ],
         "doe_award": [
@@ -450,6 +465,11 @@
             "date": "2026-12-18",
             "last_seen": "2026-12-18",
             "value": "{\"value\": \"Operation Contract 옵션 미행사 지속, Piketon 리스 장기연장 목표시한 2026-12-31 아직 미도래(법적 구속력 없음, 미확정)\", \"unit\": \"\", \"period\": \"2026-12-18\", \"note\": \"10-Q(2026-11-04) 및 이후 보도 재확인, 2026-12-17 관측과 동일·변동없음. Production Contract($900M, 2026-06-30 서명)는 별개로 정상 진행 중\"}"
+          },
+          {
+            "date": "2026-12-21",
+            "last_seen": "2026-12-21",
+            "value": "{\"value\": \"Operation Contract 옵션 미행사 지속, Piketon 장기리스연장 목표시한 2026-12-31 아직 미도래(미확정)\", \"unit\": \"\", \"period\": \"2026-12-21\", \"note\": \"신규 확인(7일 초과 구실적): 2026-10-19 Piketon 리스 수정 및 2026-10-20 'HALEU Transfer Agreement' 체결 — DOE가 ACO에 HALEU/LEU feed·heels·tails 등 자산 소유권 이전, ACO가 시설비용·유지보수·환경책임 부담 및 대DOE 재판매옵션 보유(10-Q 2026-11-04 공시). 이는 기존 추적 중인 'Operation Contract 추가옵션 미행사' 및 'Dec 31 장기연장 목표'와는 별개 사안이며 thesis 임팩트는 중립(이미 알려진 구조 정리)\"}"
           }
         ],
         "leu_backlog": [
@@ -477,6 +497,11 @@
             "date": "2026-12-18",
             "last_seen": "2026-12-18",
             "value": "{\"value\": 70, \"unit\": \"억달러($7.0B)\", \"period\": \"2026-12-07\", \"note\": \"변동없음, 2026-12-17 관측과 동일. LEU+HALEU contingent $5.4B 유지(Oklo 2026-11-12, Antares 2026-09-17 계약 모두 기반영, 7일 기준 신규 아님)\"}"
+          },
+          {
+            "date": "2026-12-21",
+            "last_seen": "2026-12-21",
+            "value": "{\"value\": 70, \"unit\": \"억달러($7.0B)\", \"period\": \"2026-12-07\", \"note\": \"변동없음, 신규 계약 미확인(Oklo 11/12, Antares 9/17 기반영). 2026-12-18 관측과 동일\"}"
           }
         ],
         "DOE_옵션미행사_영향_백로그": [
@@ -597,6 +622,20 @@
             "last_seen": "2026-12-16",
             "value": "2029년"
           }
+        ],
+        "종가": [
+          {
+            "date": "2026-12-21",
+            "last_seen": "2026-12-21",
+            "value": "$79.69"
+          }
+        ],
+        "등락률": [
+          {
+            "date": "2026-12-21",
+            "last_seen": "2026-12-21",
+            "value": "+7.53~8%"
+          }
         ]
       },
       "open_flags": [
@@ -629,7 +668,7 @@
       ]
     },
     "smr-developer": {
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-21",
       "observations": {
         "nrc_permit": [
           {
@@ -661,6 +700,11 @@
             "date": "2026-12-18",
             "last_seen": "2026-12-18",
             "value": "{\"value\": \"취득\", \"unit\": \"permit_status\", \"period\": \"2026-11-09\", \"note\": \"2026-12-18 재확인, 변동 없음. Seadrift(Long Mott) 4기 Xe-100 건설허가 유지.\"}"
+          },
+          {
+            "date": "2026-12-21",
+            "last_seen": "2026-12-21",
+            "value": "{\"value\": \"취득\", \"unit\": \"permit_status\", \"period\": \"2026-11-09\", \"note\": \"2026-12-21 재확인, 변동 없음. Seadrift(Long Mott) 4기 Xe-100 건설허가 유지.\"}"
           }
         ],
         "dow_fid": [
@@ -693,6 +737,11 @@
             "date": "2026-12-18",
             "last_seen": "2026-12-18",
             "value": "{\"value\": \"미도달 — 예비투자결정 2027년, 최종투자결정은 2028년 이전 불가\", \"unit\": \"status\", \"period\": \"2026-12\", \"note\": \"2026-12-18 재확인, 신규 보도 없음. 기존 경로(예비 2027 / 최종 2028~, 최초가동 목표 2033-07) 유지. K2 임계치(2029년 이후)보다 이른 경로.\"}"
+          },
+          {
+            "date": "2026-12-21",
+            "last_seen": "2026-12-21",
+            "value": "{\"value\": \"미도달 — 예비투자결정 2027년, 최종투자결정은 2028년 이전 불가\", \"unit\": \"status\", \"period\": \"2026-12\", \"note\": \"2026-12-21 재확인, 신규 보도 없음. CEO Clay Sell 12/12 발언 재확인(예비 2027 / 최종 수개월 후). K2 임계치(2029년 이후)보다 이른 경로 유지.\"}"
           }
         ],
         "cash_runway": [
@@ -725,6 +774,11 @@
             "date": "2026-12-18",
             "last_seen": "2026-12-18",
             "value": "{\"value\": 1558.4, \"unit\": \"백만달러 (현금+단기투자, 2026Q3말)\", \"period\": \"2026Q3\", \"note\": \"2026-12-18 재확인, 신규 10-Q·증자 공시 없음(다음 분기 실적 전). K5 해당 없음.\"}"
+          },
+          {
+            "date": "2026-12-21",
+            "last_seen": "2026-12-21",
+            "value": "{\"value\": 1558.4, \"unit\": \"백만달러 (현금+단기투자, 2026Q3말)\", \"period\": \"2026Q3\", \"note\": \"2026-12-21 재확인, 신규 10-Q·증자 공시 없음(다음 분기 실적 전). CEO의 35만주 개인 지분 매각(12/16, 약 $294만)은 회사 희석 아님 — K5 해당 없음.\"}"
           }
         ],
         "competitor_first": [
@@ -757,6 +811,11 @@
             "date": "2026-12-18",
             "last_seen": "2026-12-18",
             "value": "{\"value\": 0, \"unit\": \"상업운전 도달 경쟁사 수\", \"period\": \"2026-12\", \"note\": \"2026-12-18 재확인, 전원 상업운전 미도달 유지. TerraPower(건설중, 2030 완공·2031 가동 목표), Kairos Hermes(완공시한 2029-04-30), Oklo(2026-12-10 NRC와 Aurora 안전분류 회의 — 여전히 사전신청 단계), NuScale·BWXT 변동 없음.\"}"
+          },
+          {
+            "date": "2026-12-21",
+            "last_seen": "2026-12-21",
+            "value": "{\"value\": 0, \"unit\": \"상업운전 도달 경쟁사 수\", \"period\": \"2026-12\", \"note\": \"2026-12-21 재확인, 전원 상업운전 미도달 유지. TerraPower(2030 완공/2031 가동 목표, Bechtel 이탈 후 EPC 공백), Kairos Hermes(2029-04 완공시한), Oklo(사전신청 단계), NuScale(RoPower 퇴출 유지).\"}"
           }
         ],
         "trisox": [
@@ -789,6 +848,11 @@
             "date": "2026-12-18",
             "last_seen": "2026-12-18",
             "value": "{\"value\": \"상업생산 전(건설중), 2028년초 목표\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"2026-12-18 재확인, 변동 없음. TX-1(오크리지) 본구조체 완공 상태 유지. Johnson Fistel 투자자 조사 관련 보도자료가 2026-12-17 재게재되었으나 2026-12-10 공개된 기존 조사(TX-1 조달지연 공시 적정성)와 동일 내용으로 신규 사실 없음 — 기존 open flag 유지, 추가 악화 신호 아님.\"}"
+          },
+          {
+            "date": "2026-12-21",
+            "last_seen": "2026-12-21",
+            "value": "{\"value\": \"상업생산 전(건설중), 2028년초 목표\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"2026-12-21 재확인, 변동 없음. TX-1(오크리지) 본구조체 완공 후 설비설치 단계. 경쟁 TRISO 공급 동향(BWXT-Kairos 협력)은 2025년 9월 기존 사실로 신규 아님 — 참고용으로만 확인.\"}"
           }
         ],
         "주가_IPO대비": [
@@ -817,6 +881,13 @@
             "date": "2026-12-17",
             "last_seen": "2026-12-17",
             "value": "약 10억달러"
+          }
+        ],
+        "제안 용량": [
+          {
+            "date": "2026-12-21",
+            "last_seen": "2026-12-21",
+            "value": "최대 960MW (최대 12기)"
           }
         ]
       },
@@ -3023,7 +3094,7 @@
       "2027년 추가 현금소진 전망": [
         {
           "date": "2026-12-17",
-          "last_seen": "2026-12-17",
+          "last_seen": "2026-12-21",
           "value": "$40B"
         }
       ],
@@ -3350,6 +3421,62 @@
           "date": "2026-12-18",
           "last_seen": "2026-12-18",
           "value": "2026-11-19"
+        }
+      ],
+      "하이퍼스케일러 capex 가이던스(재확인)": [
+        {
+          "date": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "value": "MSFT ~$170B(2026, 3자데이터홀 지연에 따른 회계조정 -$5B, 수요둔화 아님) / AMZN ~$220B(기존 ~$200B에서 상향) / GOOGL $195-205B 유지 / META $135-145B(저점 2분기 연속 상향) — L1 미충족"
+        }
+      ],
+      "대형 전력용 변압기 리드타임(재확인)": [
+        {
+          "date": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "value": "표준 160주+(3년+), 주요 제조사 44~58개월, 일부 유럽 제조사 20~32개월 — 3년 이하 전환 신호 없음, L3 미충족"
+        }
+      ],
+      "Q3 2026 글로벌 데이터센터 capex(Dell'Oro)": [
+        {
+          "date": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "value": "전년동기대비 +95%, 美 4대 CSP 합산 +85% — capex 모멘텀 자체는 견조, L1/L2 둔화 신호와 상충"
+        }
+      ],
+      "OpenAI 대출조건": [
+        {
+          "date": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "value": "대주단이 칩담보대출 만기를 5년→3년 단축 요구(FT, 2026-12-20, 미확정 협상중)"
+        }
+      ],
+      "Apollo(Slok) AI 지출탄력성": [
+        {
+          "date": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "value": "AI 가격 1%인하당 지출증가율 5.5%(Q2 2026)→1.2%(Q4 2026), 2027년 데이터센터 구축 둔화 리스크 경고"
+        }
+      ],
+      "대출 요구 만기": [
+        {
+          "date": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "value": "5년 → 3년"
+        }
+      ],
+      "2026년 현금소진 전망": [
+        {
+          "date": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "value": "$25B → $45B"
+        }
+      ],
+      "AI 가격 1% 인하시 지출증가율": [
+        {
+          "date": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "value": "5.5%(2026 Q2) → 1.2%(2026 Q4)"
         }
       ]
     },
@@ -3961,8 +4088,92 @@
             "from_feed": false
           }
         ]
+      },
+      {
+        "signal": "하이퍼스케일러 4사 capex 가이던스 하향 관련 선행지표 — AI랩 자금조달 조건 추가 악화",
+        "level": "YELLOW",
+        "first_seen": "2026-12-21",
+        "last_seen": "2026-12-21",
+        "count": 1,
+        "summary": "FT 보도(2026-12-20)에 따르면 OpenAI의 칩담보 대출 대주단이 기존 5년 만기 조건을 3년으로 단축할 것을 요구하고 있으며, 리스 만료 시점까지 전액 상환을 요구하는 등 신용도 우려를 반영한 조건 강화가 진행 중이다. OpenAI의 2026년 현금소진 전망은 $25B에서 $45B로 상향됐고 2027년 추가 $40B 소진이 예상되며, 신용등급이 없어 회사채 발행 대신 대출에 의존하는 구조다. 아직 협상 중인 조건으로 확정되지 않았으며, Big4(MSFT/GOOGL/AMZN/META)의 공식 capex 가이던스 자체와는 직접 무관하다.",
+        "sources": [
+          {
+            "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+            "outlet": "The Decoder",
+            "date": "2026-12-20",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://dailyaibrief.com/news/openai-lenders-stricter-loan-terms-chip-financing-ft-ie8WLulB",
+            "outlet": "Daily AI Brief (citing FT)",
+            "date": "2026-12-20",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://aiweekly.co/alerts/ft-lenders-force-openai-chip-backed-debt-to-three-year-terms-from-five-on-45b",
+            "outlet": "AI Weekly",
+            "date": "2026-12-20",
+            "tier": "S3",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://worldattention.com/stories/openai-financing-negotiations-december-2026-592ac040e4",
+            "outlet": "WorldAttention",
+            "date": "2026-12-20",
+            "tier": "S3",
+            "note": "",
+            "from_feed": false
+          }
+        ]
+      },
+      {
+        "signal": "하이퍼스케일러 capex 가이던스 하향 관련 선행지표 — AI 수요 성장 둔화 경고(제본스의 역설 약화)",
+        "level": "YELLOW",
+        "first_seen": "2026-12-21",
+        "last_seen": "2026-12-21",
+        "count": 1,
+        "summary": "Apollo Global Management 수석 이코노미스트 토스텐 슬뢰크가 이번주 발표한 보고서에서 AI 붐을 지탱해온 '제본스의 역설'(가격 하락이 지출 증가를 압도) 효과가 약화되고 있다고 경고했다. AI 가격 1% 인하 시 지출 증가율이 2026년 2분기 5.5%에서 4분기 1.2%로 급감했으며, 대출금리 상승·전력망 부담·정치적 반발·엔비디아 관련 이슈 등을 데이터센터 구축이 2027년 둔화될 수 있는 요인으로 제시했다. 이는 빅4의 공식 capex 가이던스 변경이 아닌 애널리스트 경고로, 아직 L1 직접 트리거는 아니다.",
+        "sources": [
+          {
+            "url": "https://finance.yahoo.com/technology/ai/articles/tokens-getting-cheaper-companies-spending-185229986.html",
+            "outlet": "Yahoo Finance",
+            "date": "2026-12-19",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://finance.yahoo.com/markets/article/a-160-year-old-paradox-behind-the-ai-boom-may-be-breaking-chart-of-the-day-140000184.html",
+            "outlet": "Yahoo Finance",
+            "date": "2026-12-19",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://tldrdailynews.com/news/business/technology/ai-spending-paradox-cracks-as-efficiency-gains-fail-to-drive-demand-vr3li1bcxg",
+            "outlet": "TLDR Daily News",
+            "date": "2026-12-19",
+            "tier": "S3",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://ca.headtopics.com/news/apollo-s-torsten-sl-k-warns-ai-spending-paradox-is-90904667",
+            "outlet": "HeadTopics",
+            "date": "2026-12-19",
+            "tier": "S3",
+            "note": "",
+            "from_feed": false
+          }
+        ]
       }
     ],
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-21"
   }
 }

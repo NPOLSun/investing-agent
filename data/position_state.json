@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0",
-    "last_run": "2026-12-21"
+    "last_run": "2026-12-22"
   },
   "positions": {
     "point-of-load": {
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "observations": {
         "royalty_revenue": [
           {
@@ -56,6 +56,11 @@
             "date": "2026-12-21",
             "last_seen": "2026-12-21",
             "value": "{\"value\": \"1차 사건(337-TA-1370/Fed. Cir. 25-1616) Foxconn 라이선스 인정 쟁점은 2026-11-03 구두변론 종료 후 연방순회항소법원 판결 대기 상태 지속 - 2026-12-20 기준 판결 미발표, 예상 시기(2027-02~05) 변동 없음; 2차 사건(337-TA-1484) evidentiary hearing 2027-01, target date 2027-09-20 재확인; 3차 사건(337-TA-1526) ALJ가 2026-11-13 설정한 target date(최종 initial determination 2028-01-13, 전체완료 목표 2028-05-15)가 검색에서 재확인됨\", \"unit\": \"status\", \"period\": \"2026-12-21\", \"note\": \"12/18 기록은 1526 target date를 2028-12-31로 기재했으나 금일 검색된 1차 자료(ALJ 2026-11-13 결정)는 2028-05-15로 나타남 - 두 수치 모두 2026-11월 중순 설정된 절차 일정이고 신규 판정 아님(소송 기일·절차 변동은 보고 대상 제외 규칙에 해당). 다음 점검 시 공식 USITC 문서로 재확인 필요. K1·K2 트리거 사건(25-1616, 1484)은 금주 변동 없음\"}"
+          },
+          {
+            "date": "2026-12-22",
+            "last_seen": "2026-12-22",
+            "value": "{\"value\": \"1차 사건(337-TA-1370/Fed. Cir. 25-1616) Foxconn 라이선스 인정 쟁점은 2026-11-03 구두변론 종료 후 연방순회항소법원 판결 여전히 미발표(2026-12-21 기준), 예상 시기(2027-02~05) 변동 없음; 2차 사건(337-TA-1484) evidentiary hearing 2027-01, target date 2027-09-20 재확인, 피고 명단에 Delta·MPS·Quanta·Wistron·Wiwynn 등 포함; 3차 사건(337-TA-1526) 절차 일정(ALJ 설정) 변동 없음\", \"unit\": \"status\", \"period\": \"2026-12-22\", \"note\": \"12/21 기록 대비 실질 변동 없음 - K1·K2 트리거 사건 모두 신규 판정 없음. 소송 기일·절차 뉴스는 보고 대상 제외 규칙에 따라 별도 finding 생성하지 않음\"}"
           }
         ],
         "nvidia_reference": [
@@ -159,7 +164,7 @@
       ]
     },
     "optical-material": {
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "observations": {
         "optical_growth": [
           {
@@ -300,6 +305,13 @@
             "last_seen": "2026-12-18",
             "value": "1330억엔 → 1560억엔(JPY)"
           }
+        ],
+        "하이퍼스케일 DC 연결용 fiber 수요": [
+          {
+            "date": "2026-12-22",
+            "last_seen": "2026-12-22",
+            "value": "2026년 약 2백만 fiber-mile → 2030년 약 5백만 fiber-mile (약 2.5배)"
+          }
         ]
       },
       "open_flags": [
@@ -374,7 +386,7 @@
       ]
     },
     "haleu": {
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "observations": {
         "haleu_capacity": [
           {
@@ -406,6 +418,11 @@
             "date": "2026-12-21",
             "last_seen": "2026-12-21",
             "value": "{\"value\": \"96 캐스케이드(2033년까지) 목표 및 Oak Ridge $560M 증설 유지, 신규 톤수 수치 없음\", \"unit\": \"\", \"period\": \"2026-12-07\", \"note\": \"2026-12-18 관측과 동일, 변동없음\"}"
+          },
+          {
+            "date": "2026-12-22",
+            "last_seen": "2026-12-22",
+            "value": "{\"value\": \"96 캐스케이드(2033년까지) 목표 및 Oak Ridge $560M 증설 유지, 신규 톤수 수치 없음\", \"unit\": \"\", \"period\": \"2026-12-07\", \"note\": \"2026-12-21 관측과 동일, 변동없음\"}"
           }
         ],
         "competitor_haleu": [
@@ -438,6 +455,11 @@
             "date": "2026-12-21",
             "last_seen": "2026-12-21",
             "value": "{\"value\": \"0 (미국 내 상업 HALEU 생산 개시 업체 없음, 변동없음)\", \"unit\": \"업체수\", \"period\": \"2026-12-21\", \"note\": \"General Matter Paducah 제조시설(2026-12-15, $215.6M, EIS comment 마감 2026-12-28, NRC 완료목표 2028-04, 가동목표 2029)·Orano Project IKE(NRC 초안EIS 2026-11-25 라이선싱 권고, 가동 아님, 공공comment 및 안전심사 잔존)·Urenco USA(HALEU 미국생산 2030년대초 목표) 모두 상업 HALEU 생산 미개시. Orano 초안EIS는 7일 기준 구실적(11/25), General Matter 건은 2026-12-18 관측과 동일 사안\"}"
+          },
+          {
+            "date": "2026-12-22",
+            "last_seen": "2026-12-22",
+            "value": "{\"value\": \"0 (미국 내 상업 HALEU 생산 개시 업체 없음, 변동없음)\", \"unit\": \"업체수\", \"period\": \"2026-12-22\", \"note\": \"General Matter(Paducah NRC 심사 중, 수정신청 2027년 예정, 상업생산 목표 2029~2030)·Orano USA Project IKE(2026-12-10 Orano가 NRC 초안EIS의 licensing 권고 환영 발표 — 단, 이는 2026-11-25 Federal Register 공고의 후속 보도로 7일 기준 구실적, NRC 기술심사는 2027-06 완료 목표이며 HALEU는 별도 후속시설 필요)·Urenco USA(미국 내 HALEU는 2030년대 초 목표, 현재 뉴멕시코 확장은 LEU/LEU+ 단계) 모두 상업 HALEU 생산 미개시, 변동없음\"}"
           }
         ],
         "doe_award": [
@@ -470,6 +492,11 @@
             "date": "2026-12-21",
             "last_seen": "2026-12-21",
             "value": "{\"value\": \"Operation Contract 옵션 미행사 지속, Piketon 장기리스연장 목표시한 2026-12-31 아직 미도래(미확정)\", \"unit\": \"\", \"period\": \"2026-12-21\", \"note\": \"신규 확인(7일 초과 구실적): 2026-10-19 Piketon 리스 수정 및 2026-10-20 'HALEU Transfer Agreement' 체결 — DOE가 ACO에 HALEU/LEU feed·heels·tails 등 자산 소유권 이전, ACO가 시설비용·유지보수·환경책임 부담 및 대DOE 재판매옵션 보유(10-Q 2026-11-04 공시). 이는 기존 추적 중인 'Operation Contract 추가옵션 미행사' 및 'Dec 31 장기연장 목표'와는 별개 사안이며 thesis 임팩트는 중립(이미 알려진 구조 정리)\"}"
+          },
+          {
+            "date": "2026-12-22",
+            "last_seen": "2026-12-22",
+            "value": "{\"value\": \"Operation Contract 옵션 미행사 지속, Piketon 장기리스연장 목표시한 2026-12-31 아직 미도래(미확정)\", \"unit\": \"\", \"period\": \"2026-12-22\", \"note\": \"2026-12-21 관측과 동일, 변동없음. 연장 성사 여부는 연말(12/31) 전후 확인 필요. 검색된 'Centrus Energy Secures Contract Extension...' 보도자료는 2025-06-25 구실적(HALEU Production Contract 1년 연장, $110M)으로 현재 미해결 쟁점과 무관\"}"
           }
         ],
         "leu_backlog": [
@@ -502,6 +529,11 @@
             "date": "2026-12-21",
             "last_seen": "2026-12-21",
             "value": "{\"value\": 70, \"unit\": \"억달러($7.0B)\", \"period\": \"2026-12-07\", \"note\": \"변동없음, 신규 계약 미확인(Oklo 11/12, Antares 9/17 기반영). 2026-12-18 관측과 동일\"}"
+          },
+          {
+            "date": "2026-12-22",
+            "last_seen": "2026-12-22",
+            "value": "{\"value\": 70, \"unit\": \"억달러($7.0B)\", \"period\": \"2026-12-07\", \"note\": \"변동없음, 2026-12-21 관측과 동일. 신규 계약 미확인\"}"
           }
         ],
         "DOE_옵션미행사_영향_백로그": [
@@ -668,7 +700,7 @@
       ]
     },
     "smr-developer": {
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "observations": {
         "nrc_permit": [
           {
@@ -705,6 +737,11 @@
             "date": "2026-12-21",
             "last_seen": "2026-12-21",
             "value": "{\"value\": \"취득\", \"unit\": \"permit_status\", \"period\": \"2026-11-09\", \"note\": \"2026-12-21 재확인, 변동 없음. Seadrift(Long Mott) 4기 Xe-100 건설허가 유지.\"}"
+          },
+          {
+            "date": "2026-12-22",
+            "last_seen": "2026-12-22",
+            "value": "{\"value\": \"취득\", \"unit\": \"permit_status\", \"period\": \"2026-11-09\", \"note\": \"2026-12-22 재확인, 변동 없음. Seadrift(Long Mott) 4기 Xe-100 건설허가 유지.\"}"
           }
         ],
         "dow_fid": [
@@ -742,6 +779,11 @@
             "date": "2026-12-21",
             "last_seen": "2026-12-21",
             "value": "{\"value\": \"미도달 — 예비투자결정 2027년, 최종투자결정은 2028년 이전 불가\", \"unit\": \"status\", \"period\": \"2026-12\", \"note\": \"2026-12-21 재확인, 신규 보도 없음. CEO Clay Sell 12/12 발언 재확인(예비 2027 / 최종 수개월 후). K2 임계치(2029년 이후)보다 이른 경로 유지.\"}"
+          },
+          {
+            "date": "2026-12-22",
+            "last_seen": "2026-12-22",
+            "value": "{\"value\": \"미도달 — 예비투자결정 2027년, 최종투자결정은 2028년 이전 불가\", \"unit\": \"status\", \"period\": \"2026-12\", \"note\": \"2026-12-22 재확인(oilandgas360, etherninja 보도). 'Dow가 2027년 하반기 예비투자결정 착수, 2028년 이전 최종결정 없음' 경로 변동 없음. K2 임계치(2029년 이후)보다 이른 경로 유지.\"}"
           }
         ],
         "cash_runway": [
@@ -779,6 +821,11 @@
             "date": "2026-12-21",
             "last_seen": "2026-12-21",
             "value": "{\"value\": 1558.4, \"unit\": \"백만달러 (현금+단기투자, 2026Q3말)\", \"period\": \"2026Q3\", \"note\": \"2026-12-21 재확인, 신규 10-Q·증자 공시 없음(다음 분기 실적 전). CEO의 35만주 개인 지분 매각(12/16, 약 $294만)은 회사 희석 아님 — K5 해당 없음.\"}"
+          },
+          {
+            "date": "2026-12-22",
+            "last_seen": "2026-12-22",
+            "value": "{\"value\": 1558.4, \"unit\": \"백만달러 (현금+단기투자, 2026Q3말)\", \"period\": \"2026Q3\", \"note\": \"2026-12-22 재확인, 다음 분기 실적 전으로 신규 10-Q 없음. 2026-12-03 8-K의 수권주식수 감축은 발행주식 희석 아님(기존 확인 반복). 신규 증자·희석 이벤트 없음 — K5 해당 없음.\"}"
           }
         ],
         "competitor_first": [
@@ -816,6 +863,11 @@
             "date": "2026-12-21",
             "last_seen": "2026-12-21",
             "value": "{\"value\": 0, \"unit\": \"상업운전 도달 경쟁사 수\", \"period\": \"2026-12\", \"note\": \"2026-12-21 재확인, 전원 상업운전 미도달 유지. TerraPower(2030 완공/2031 가동 목표, Bechtel 이탈 후 EPC 공백), Kairos Hermes(2029-04 완공시한), Oklo(사전신청 단계), NuScale(RoPower 퇴출 유지).\"}"
+          },
+          {
+            "date": "2026-12-22",
+            "last_seen": "2026-12-22",
+            "value": "{\"value\": 0, \"unit\": \"상업운전 도달 경쟁사 수\", \"period\": \"2026-12\", \"note\": \"2026-12-22 재확인, 전원 상업운전 미도달 유지. Oklo는 Meta 자금지원(2026-12-19)·Lightbridge 연료협력 확대(2026-12-17)로 파이프라인 보강했으나 여전히 라이선스 미취득 단계. TerraPower(2031 가동 목표)·Kairos(2029-04 완공시한)·NuScale(루마니아 퇴출 유지) 변동 없음.\"}"
           }
         ],
         "trisox": [
@@ -853,6 +905,11 @@
             "date": "2026-12-21",
             "last_seen": "2026-12-21",
             "value": "{\"value\": \"상업생산 전(건설중), 2028년초 목표\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"2026-12-21 재확인, 변동 없음. TX-1(오크리지) 본구조체 완공 후 설비설치 단계. 경쟁 TRISO 공급 동향(BWXT-Kairos 협력)은 2025년 9월 기존 사실로 신규 아님 — 참고용으로만 확인.\"}"
+          },
+          {
+            "date": "2026-12-22",
+            "last_seen": "2026-12-22",
+            "value": "{\"value\": \"상업생산 전(건설중), 2028년초 목표\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"2026-12-22 재확인, 변동 없음. Johnson Fistel 투자자 조사 보도자료가 2026-12-21 재게재되었으나 2026-12-10 기존 조사와 동일 내용 — 신규 악화 신호 아님, 기존 open flag 유지.\"}"
           }
         ],
         "주가_IPO대비": [
@@ -888,6 +945,20 @@
             "date": "2026-12-21",
             "last_seen": "2026-12-21",
             "value": "최대 960MW (최대 12기)"
+          }
+        ],
+        "제안_용량": [
+          {
+            "date": "2026-12-22",
+            "last_seen": "2026-12-22",
+            "value": "최대 960MW (최대 12기 Xe-100)"
+          }
+        ],
+        "주가_반응": [
+          {
+            "date": "2026-12-22",
+            "last_seen": "2026-12-22",
+            "value": "XE +9.25%~장중 최대 +19% (2026-12-21), 거래량 ×1.81"
           }
         ]
       },
@@ -2892,6 +2963,11 @@
           "date": "2026-12-14",
           "last_seen": "2026-12-14",
           "value": "30%(2026-10) → 52%(2026-11, 11/6~11/12 조사, 2026-11-18 보도) — 7일 이전 자료라 신규 finding 아님, 센티먼트 악화 참고용"
+        },
+        {
+          "date": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "value": "30%(2026-10) → 52%(2026-11) → 56%(2026-12, 12/4~12/10 조사)"
         }
       ],
       "대형 전력용 변압기 리드타임(교차확인)": [
@@ -3747,6 +3823,83 @@
           "last_seen": "2026-12-21",
           "value": "2025-01-01 이후"
         }
+      ],
+      "하이퍼스케일러(MSFT/GOOGL/AMZN/META) capex 가이던스/데이터센터착공/변압기리드타임/SMR": [
+        {
+          "date": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "value": "변동 없음 — 2026년 공식 가이던스 $730B 안팎 유지(Q3 기준 하향 사례 없음, Meta·CoreWeave·Nebius 오히려 상향), 데이터센터 건설은 오히려 가속(2030년 216GW 전망 vs 2025년 65GW). L1/L2/L3/L4 모두 미충족"
+        }
+      ],
+      "미 AI칩 대중 수출통제 법안(수출통제현대화법) 진행상황": [
+        {
+          "date": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "value": "상원 만장일치 통과(2026-12-20) → 하원 만장일치 331-0 통과(2026-12-21) → 트럼프 서명 대기"
+        }
+      ],
+      "말레이시아 데이터센터 고객심사 지시": [
+        {
+          "date": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "value": "BIS Entity List 47개 기업(12개국) 추가(2026-12-18 발효)에 따라 말레이시아 정부가 데이터센터에 고객·거래상대방 심사 지시(싱가포르/인도네시아/태국/브라질도 유사 대상국 거론)"
+        }
+      ],
+      "2027년 美 투자등급 회사채 발행 전망(JPMorgan, 7일 경과 자료 참고용)": [
+        {
+          "date": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "value": "$2.1T(2026 기록치 $2T 재경신 전망), AI 관련 채권만 $450B(2026년 $368B에서 증가), 하이퍼스케일러+데이터센터/칩금융 합산이 전체의 20%+ 차지 — 11월 중순 발표 자료 재인용으로 신규 finding 아님"
+        }
+      ],
+      "하원 표결": [
+        {
+          "date": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "value": "331-0 (만장일치, 2026-12-21)"
+        }
+      ],
+      "상원 통과": [
+        {
+          "date": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "value": "만장일치 (2026-12-20)"
+        }
+      ],
+      "BIS 신규 Entity List 추가": [
+        {
+          "date": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "value": "47개 기업(12개국), 2026-12-18 발효"
+        }
+      ],
+      "하이퍼스케일러 capex 감축 기대 비율": [
+        {
+          "date": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "value": "52%(2026-11) → 56%(2026-12, 12/4~12/10 조사)"
+        }
+      ],
+      "AI버블 우려 응답률": [
+        {
+          "date": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "value": "35%"
+        }
+      ],
+      "하이퍼스케일러 신용리스크 우려 응답률": [
+        {
+          "date": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "value": "34%"
+        }
+      ],
+      "AI채권을 시스템리스크 진원지로 지목한 비율": [
+        {
+          "date": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "value": "42%"
+        }
       ]
     },
     "open_flags": [
@@ -4543,8 +4696,110 @@
             "from_feed": false
           }
         ]
+      },
+      {
+        "signal": "AI칩 대중 수출통제 강화 — 하원도 법안 통과, 트럼프 서명 대기 (L1 직접 트리거 아님, 관련 규제 리스크)",
+        "level": "YELLOW",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22",
+        "count": 1,
+        "summary": "미 하원이 2026-12-21(월) 331-0 만장일치로 수출통제현대화법(전날 상원 만장일치 통과)을 승인해 트럼프 대통령 서명을 위해 송부했다. 이 법안은 엔비디아 칩을 'restricted'(블랙웰 등)와 'covered'(H200 등) 2단계로 분류해 의회 승인 권한을 강화하고, 칩 추적·밀수 방지 의무와 동맹국의 대중 반도체 장비 판매 제한 압박 조항을 담고 있으며, Megaspeed 밀반출 스캔들발 상원 청문회 직후 초당적으로 처리됐다.",
+        "sources": [
+          {
+            "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+            "outlet": "CNBC",
+            "date": "2026-12-21",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+            "outlet": "ABC News",
+            "date": "2026-12-21",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.usnews.com/news/business/articles/2026-12-21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+            "outlet": "US News (AP)",
+            "date": "2026-12-21",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          }
+        ]
+      },
+      {
+        "signal": "미국 데이터센터 운영 규제 확산 — 말레이시아 데이터센터에 고객 미국 수출규정 준수 심사 지시 (L2 직접 트리거 아님)",
+        "level": "YELLOW",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22",
+        "count": 1,
+        "summary": "말레이시아 투자무역산업부가 미 상무부 BIS의 Entity List 신규 추가(12개국 47개 기업, 2026-12-18 발효)에 따라 자국 데이터센터 운영사들에게 블랙리스트 기업과의 신규 계약·임대·서비스 체결을 금지하고 고객·거래상대방을 Entity List 및 'Country Group D:5' 연계 여부로 심사하도록 지시했다. 싱가포르·인도네시아·태국·브라질 등도 같은 맥락에서 미국의 추가 수출통제 대상으로 거론되고 있다.",
+        "sources": [
+          {
+            "url": "https://www.nst.com.my/business/economy/2026/12/1603564/trade-ministry-warns-data-centres-against-us-blacklisted-entities",
+            "outlet": "New Straits Times",
+            "date": "2026-12-21",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://theedgemalaysia.com/node/827004",
+            "outlet": "The Edge Malaysia",
+            "date": "2026-12-21",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://globaleye24.com/news/malaysia-orders-data-centers-to-vet-clients-for-compliance-with-us-rules-6372",
+            "outlet": "GlobalEye24",
+            "date": "2026-12-21",
+            "tier": "S3",
+            "note": "",
+            "from_feed": false
+          }
+        ]
+      },
+      {
+        "signal": "하이퍼스케일러 capex 감축 기대 센티먼트 추가 악화 (L1 선행 심리지표, 공식 가이던스 변경 아님)",
+        "level": "YELLOW",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22",
+        "count": 1,
+        "summary": "BofA 12월 글로벌 펀드매니저 서베이(12/4~12/10 조사, 189명·운용자산 $547B, 2026-12-17 발표)에서 향후 6개월 내 하이퍼스케일러 중 한 곳이 capex를 감축할 것으로 기대하는 비율이 11월 52%에서 12월 56%로 상승했다. 'AI버블 형성'을 최대 리스크로 꼽은 응답은 35%, '하이퍼스케일러 신용리스크'는 34%였고, 42%는 AI 관련 채권을 시스템 신용위험의 가장 유력한 진원지로 지목했다.",
+        "sources": [
+          {
+            "url": "https://www.aninews.in/news/business/ai-bubble-hyperscaler-credit-risks-top-market-concerns-56-expect-capex-cuts-bofa20261217074355/",
+            "outlet": "ANI News",
+            "date": "2026-12-17",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://mlq.ai/news/56-of-fund-managers-expect-a-big-ai-spender-to-cut-capex-bofa-says/",
+            "outlet": "MLQ.ai",
+            "date": "2026-12-17",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://cryptobriefing.com/bofa-survey-fund-managers-ai-capex-cuts/",
+            "outlet": "CryptoBriefing",
+            "date": "2026-12-17",
+            "tier": "S3",
+            "note": "",
+            "from_feed": false
+          }
+        ]
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   }
 }

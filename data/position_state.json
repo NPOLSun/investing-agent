@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0",
-    "last_run": "2026-12-22"
+    "last_run": "2026-12-23"
   },
   "positions": {
     "point-of-load": {
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "observations": {
         "royalty_revenue": [
           {
@@ -61,6 +61,11 @@
             "date": "2026-12-22",
             "last_seen": "2026-12-22",
             "value": "{\"value\": \"1차 사건(337-TA-1370/Fed. Cir. 25-1616) Foxconn 라이선스 인정 쟁점은 2026-11-03 구두변론 종료 후 연방순회항소법원 판결 여전히 미발표(2026-12-21 기준), 예상 시기(2027-02~05) 변동 없음; 2차 사건(337-TA-1484) evidentiary hearing 2027-01, target date 2027-09-20 재확인, 피고 명단에 Delta·MPS·Quanta·Wistron·Wiwynn 등 포함; 3차 사건(337-TA-1526) 절차 일정(ALJ 설정) 변동 없음\", \"unit\": \"status\", \"period\": \"2026-12-22\", \"note\": \"12/21 기록 대비 실질 변동 없음 - K1·K2 트리거 사건 모두 신규 판정 없음. 소송 기일·절차 뉴스는 보고 대상 제외 규칙에 따라 별도 finding 생성하지 않음\"}"
+          },
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "{\"value\": \"1차 사건(337-TA-1370/Fed. Cir. 25-1616) Foxconn 라이선스 쟁점은 연방순회항소법원 판결 여전히 미발표(2026-12-22 기준), 예상 시기 2027-02~05 변동 없음; 2차 사건(337-TA-1484) target date 2027-09-20 재확인; 3차 사건(337-TA-1526) 절차 일정 변동 없음\", \"unit\": \"status\", \"period\": \"2026-12-23\", \"note\": \"전일 대비 실질 변동 없음, 신규 판정 없음\"}"
           }
         ],
         "nvidia_reference": [
@@ -80,6 +85,11 @@
             "date": "2026-12-16",
             "last_seen": "2026-12-16",
             "value": "{\"value\": \"업계 전반 800VDC 채택 모멘텀 지속 확인 - Vertiv 가 랙·AI 컴퓨트 포드·데이터홀 전 레벨로 800VDC 포트폴리오 확장, NVIDIA 는 Rubin Ultra·Kyber 랙 아키텍처(2027년)부터 800VDC 요구 예정, OCP 서밋(2026-10)에서 복수 반도체사가 800V DC 전력변환 설계 공개\", \"unit\": \"status\", \"period\": \"2026-12-16\", \"note\": \"Vicor 자체의 점유율·수주 수치는 확인 안됨, 업계 방향성만 재확인. 출처 일부는 12월 상순 발행으로 신규 뉴스라기보다 누적 동향\"}"
+          },
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "{\"value\": \"Infineon 이 ±400V/800V 지원 고전압 전력분배보드(HV PDB) 레퍼런스 디자인 공개(12/15), NVIDIA MGX 생태계 내 800VDC 채택 모멘텀 지속\", \"unit\": \"status\", \"period\": \"2026-12-23\", \"note\": \"소스 발행일 2026-12-15 로 7일 창 경계 밖 자료, Vicor 자체 점유율 변화는 확인 안됨\"}"
           }
         ],
         "license_effective_date": [
@@ -115,6 +125,27 @@
             "date": "2026-12-16",
             "last_seen": "2026-12-16",
             "value": "$123.62 (2026-12-15 기준)"
+          }
+        ],
+        "VICR_종가": [
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "132.19"
+          }
+        ],
+        "일간등락률": [
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "-5.52%~-6%"
+          }
+        ],
+        "QQQ": [
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "-2% 내외"
           }
         ]
       },
@@ -160,11 +191,37 @@
               "from_feed": false
             }
           ]
+        },
+        {
+          "signal": "일부 개인 블로거 분석(adikumar.co, temple8capital)이 NVIDIA Rubin 세대의 ",
+          "level": "YELLOW",
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23",
+          "count": 1,
+          "summary": "일부 개인 블로거 분석(adikumar.co, temple8capital)이 NVIDIA Rubin 세대의 1차 전력공급(VRM) 공급사 결정이 2027년 1분기경 확정될 것으로 추정하고 있다. Vicor VPD 채택 유지 대 MPS/Infineon 대체 여부가 이 시점에 드러날 수 있다는 주장이나, 공식 NVIDIA·Vicor 발표나 1차 자료로 확인되지 않은 추정이다.",
+          "sources": [
+            {
+              "url": "https://adikumar.co/tech-spotlight-01-vicor-direct-to-pin-power/",
+              "outlet": "adikumar.co (개인 블로그)",
+              "date": "2026-12",
+              "tier": "S3",
+              "note": "",
+              "from_feed": false
+            },
+            {
+              "url": "https://temple8capital.substack.com/p/nvidia-vera-rubin-stocks-gtc-2026-supply-chain-toll-booths",
+              "outlet": "temple8capital.substack.com",
+              "date": "2026-03",
+              "tier": "S3",
+              "note": "",
+              "from_feed": false
+            }
+          ]
         }
       ]
     },
     "optical-material": {
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "observations": {
         "optical_growth": [
           {
@@ -312,6 +369,20 @@
             "last_seen": "2026-12-22",
             "value": "2026년 약 2백만 fiber-mile → 2030년 약 5백만 fiber-mile (약 2.5배)"
           }
+        ],
+        "GLW_12/22_하락률": [
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "-3.38%~-4.27%"
+          }
+        ],
+        "하원_표결": [
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "331-0"
+          }
         ]
       },
       "open_flags": [
@@ -386,7 +457,7 @@
       ]
     },
     "haleu": {
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "observations": {
         "haleu_capacity": [
           {
@@ -423,6 +494,11 @@
             "date": "2026-12-22",
             "last_seen": "2026-12-22",
             "value": "{\"value\": \"96 캐스케이드(2033년까지) 목표 및 Oak Ridge $560M 증설 유지, 신규 톤수 수치 없음\", \"unit\": \"\", \"period\": \"2026-12-07\", \"note\": \"2026-12-21 관측과 동일, 변동없음\"}"
+          },
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "{\"value\": \"96 캐스케이드(2033년까지) 목표 및 Oak Ridge $560M 증설 유지, 신규 톤수 수치 없음\", \"unit\": \"\", \"period\": \"2026-12-07\", \"note\": \"변동없음, 2026-12-22 관측과 동일\"}"
           }
         ],
         "competitor_haleu": [
@@ -460,6 +536,11 @@
             "date": "2026-12-22",
             "last_seen": "2026-12-22",
             "value": "{\"value\": \"0 (미국 내 상업 HALEU 생산 개시 업체 없음, 변동없음)\", \"unit\": \"업체수\", \"period\": \"2026-12-22\", \"note\": \"General Matter(Paducah NRC 심사 중, 수정신청 2027년 예정, 상업생산 목표 2029~2030)·Orano USA Project IKE(2026-12-10 Orano가 NRC 초안EIS의 licensing 권고 환영 발표 — 단, 이는 2026-11-25 Federal Register 공고의 후속 보도로 7일 기준 구실적, NRC 기술심사는 2027-06 완료 목표이며 HALEU는 별도 후속시설 필요)·Urenco USA(미국 내 HALEU는 2030년대 초 목표, 현재 뉴멕시코 확장은 LEU/LEU+ 단계) 모두 상업 HALEU 생산 미개시, 변동없음\"}"
+          },
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "{\"value\": \"0 (미국 내 상업 HALEU 생산 개시 업체 없음, 변동없음)\", \"unit\": \"업체수\", \"period\": \"2026-12-23\", \"note\": \"General Matter(Paducah NRC 심사 중, 상업생산 목표 2029~2030)·Orano USA Project IKE(RAI 응답 2026-12-14 완료 목표, NRC 심사 2027-06 완료 예정, 가동 2031년 전후)·Urenco USA(미국 HALEU는 2030년대초 목표, 2026-12-17 LEU 7번째 캐스케이드 가동은 HALEU 아님) 모두 상업 HALEU 생산 미개시\"}"
           }
         ],
         "doe_award": [
@@ -497,6 +578,11 @@
             "date": "2026-12-22",
             "last_seen": "2026-12-22",
             "value": "{\"value\": \"Operation Contract 옵션 미행사 지속, Piketon 장기리스연장 목표시한 2026-12-31 아직 미도래(미확정)\", \"unit\": \"\", \"period\": \"2026-12-22\", \"note\": \"2026-12-21 관측과 동일, 변동없음. 연장 성사 여부는 연말(12/31) 전후 확인 필요. 검색된 'Centrus Energy Secures Contract Extension...' 보도자료는 2025-06-25 구실적(HALEU Production Contract 1년 연장, $110M)으로 현재 미해결 쟁점과 무관\"}"
+          },
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "{\"value\": \"Operation Contract 옵션 미행사 지속, Piketon 장기리스연장 목표시한 2026-12-31 아직 미도래(법적 구속력 없음, 미확정)\", \"unit\": \"\", \"period\": \"2026-12-23\", \"note\": \"변동없음, 2026-12-22 관측과 동일. Production Contract($900M, 옵션포함 $1.07B)는 별개로 정상 진행 중\"}"
           }
         ],
         "leu_backlog": [
@@ -534,6 +620,11 @@
             "date": "2026-12-22",
             "last_seen": "2026-12-22",
             "value": "{\"value\": 70, \"unit\": \"억달러($7.0B)\", \"period\": \"2026-12-07\", \"note\": \"변동없음, 2026-12-21 관측과 동일. 신규 계약 미확인\"}"
+          },
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "{\"value\": 70, \"unit\": \"억달러($7.0B)\", \"period\": \"2026-12-07\", \"note\": \"변동없음. 상세구성 재확인: LEU 세그먼트 백로그 약 $6.2B + Technical Solutions 세그먼트 약 $0.8B = 총 $7.0B. 신규 계약 미확인\"}"
           }
         ],
         "DOE_옵션미행사_영향_백로그": [
@@ -668,6 +759,20 @@
             "last_seen": "2026-12-21",
             "value": "+7.53~8%"
           }
+        ],
+        "2026년_신규_SWU": [
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "350,000 SWU"
+          }
+        ],
+        "가동_캐스케이드": [
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "7/8기"
+          }
         ]
       },
       "open_flags": [
@@ -700,7 +805,7 @@
       ]
     },
     "smr-developer": {
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "observations": {
         "nrc_permit": [
           {
@@ -742,6 +847,11 @@
             "date": "2026-12-22",
             "last_seen": "2026-12-22",
             "value": "{\"value\": \"취득\", \"unit\": \"permit_status\", \"period\": \"2026-11-09\", \"note\": \"2026-12-22 재확인, 변동 없음. Seadrift(Long Mott) 4기 Xe-100 건설허가 유지.\"}"
+          },
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "{\"value\": \"취득\", \"unit\": \"permit_status\", \"period\": \"2026-11-09\", \"note\": \"2026-12-23 재확인, 변동 없음. Seadrift(Long Mott) 4기 Xe-100 건설허가 유지.\"}"
           }
         ],
         "dow_fid": [
@@ -784,6 +894,11 @@
             "date": "2026-12-22",
             "last_seen": "2026-12-22",
             "value": "{\"value\": \"미도달 — 예비투자결정 2027년, 최종투자결정은 2028년 이전 불가\", \"unit\": \"status\", \"period\": \"2026-12\", \"note\": \"2026-12-22 재확인(oilandgas360, etherninja 보도). 'Dow가 2027년 하반기 예비투자결정 착수, 2028년 이전 최종결정 없음' 경로 변동 없음. K2 임계치(2029년 이후)보다 이른 경로 유지.\"}"
+          },
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "{\"value\": \"미도달 — 예비투자결정 2027년, 최종투자결정은 2028년 이전 불가\", \"unit\": \"status\", \"period\": \"2026-12\", \"note\": \"2026-12-23 재확인, 신규 보도 없음. K2 임계치(2029년 이후)보다 이른 경로 유지.\"}"
           }
         ],
         "cash_runway": [
@@ -826,6 +941,11 @@
             "date": "2026-12-22",
             "last_seen": "2026-12-22",
             "value": "{\"value\": 1558.4, \"unit\": \"백만달러 (현금+단기투자, 2026Q3말)\", \"period\": \"2026Q3\", \"note\": \"2026-12-22 재확인, 다음 분기 실적 전으로 신규 10-Q 없음. 2026-12-03 8-K의 수권주식수 감축은 발행주식 희석 아님(기존 확인 반복). 신규 증자·희석 이벤트 없음 — K5 해당 없음.\"}"
+          },
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "{\"value\": 1558.4, \"unit\": \"백만달러 (현금+단기투자, 2026Q3말)\", \"period\": \"2026Q3\", \"note\": \"2026-12-23 재확인, 다음 분기 실적 전으로 신규 10-Q·증자 공시 없음. K5 해당 없음.\"}"
           }
         ],
         "competitor_first": [
@@ -868,6 +988,11 @@
             "date": "2026-12-22",
             "last_seen": "2026-12-22",
             "value": "{\"value\": 0, \"unit\": \"상업운전 도달 경쟁사 수\", \"period\": \"2026-12\", \"note\": \"2026-12-22 재확인, 전원 상업운전 미도달 유지. Oklo는 Meta 자금지원(2026-12-19)·Lightbridge 연료협력 확대(2026-12-17)로 파이프라인 보강했으나 여전히 라이선스 미취득 단계. TerraPower(2031 가동 목표)·Kairos(2029-04 완공시한)·NuScale(루마니아 퇴출 유지) 변동 없음.\"}"
+          },
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "{\"value\": 0, \"unit\": \"상업운전 도달 경쟁사 수\", \"period\": \"2026-12\", \"note\": \"2026-12-23 재확인, 전원 상업운전 미도달 유지. TerraPower(2030 완공/2031 가동목표), Kairos Hermes(완공시한 2029-04-30), Oklo(2028년 목표·사전신청 단계), NuScale(루마니아 RoPower 퇴출 유지).\"}"
           }
         ],
         "trisox": [
@@ -910,6 +1035,11 @@
             "date": "2026-12-22",
             "last_seen": "2026-12-22",
             "value": "{\"value\": \"상업생산 전(건설중), 2028년초 목표\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"2026-12-22 재확인, 변동 없음. Johnson Fistel 투자자 조사 보도자료가 2026-12-21 재게재되었으나 2026-12-10 기존 조사와 동일 내용 — 신규 악화 신호 아님, 기존 open flag 유지.\"}"
+          },
+          {
+            "date": "2026-12-23",
+            "last_seen": "2026-12-23",
+            "value": "{\"value\": \"상업생산 전(건설중), 2028년초 목표\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"2026-12-23 재확인, 변동 없음. Johnson Fistel 조사는 기존(12/10, 12/17) 사안과 동일 내용 — 신규 악화 신호 아님, 기존 open flag 유지.\"}"
           }
         ],
         "주가_IPO대비": [
@@ -3996,6 +4126,11 @@
           "date": "2026-12-22",
           "last_seen": "2026-12-22",
           "value": "변동 없음 — 2026년 공식 가이던스 $730B 안팎 유지(Q3 기준 하향 사례 없음, Meta·CoreWeave·Nebius 오히려 상향), 데이터센터 건설은 오히려 가속(2030년 216GW 전망 vs 2025년 65GW). L1/L2/L3/L4 모두 미충족"
+        },
+        {
+          "date": "2026-12-23",
+          "last_seen": "2026-12-23",
+          "value": "금일 신규 업데이트 없음, 2026-12-22 기존 관측과 동일 (L1/L2/L3/L4 모두 미충족)"
         }
       ],
       "미 AI칩 대중 수출통제 법안(수출통제현대화법) 진행상황": [
@@ -4094,6 +4229,62 @@
           "date": "2026-12-22",
           "last_seen": "2026-12-22",
           "value": "발효 후 90일"
+        }
+      ],
+      "엔비디아 S&P 신용등급": [
+        {
+          "date": "2026-12-23",
+          "last_seen": "2026-12-23",
+          "value": "AA → AA-(부정적 전망), 2026-12-22, 사유: 수출통제 위반 가능성·내부통제 취약·경영진 감독 미비"
+        }
+      ],
+      "NVDA 주가(S&P 하향+수출통제법 겹침, 2026-12-22)": [
+        {
+          "date": "2026-12-23",
+          "last_seen": "2026-12-23",
+          "value": "-4.6%"
+        }
+      ],
+      "나스닥/반도체주 반응(수출통제현대화법 하원통과+NVDA 하향, 2026-12-22)": [
+        {
+          "date": "2026-12-23",
+          "last_seen": "2026-12-23",
+          "value": "나스닥 -1.3%~-1.4%, 인텔 -4~5%, 희토류주(MP Materials 등) 상승"
+        }
+      ],
+      "호르무즈 해협 유조선 피격·이란발 지정학 긴장(2026-12-22)": [
+        {
+          "date": "2026-12-23",
+          "last_seen": "2026-12-23",
+          "value": "유가 급등(WTI +3~5%, Brent +3%)·나스닥 선물 하락 — Layer0 KILL 신호(L1-L4) 직접 비해당, 전력밸류체인 연료단 간접 리스크로만 참고"
+        }
+      ],
+      "S&P 신용등급": [
+        {
+          "date": "2026-12-23",
+          "last_seen": "2026-12-23",
+          "value": "AA → AA-"
+        }
+      ],
+      "전망": [
+        {
+          "date": "2026-12-23",
+          "last_seen": "2026-12-23",
+          "value": "Stable → Negative"
+        }
+      ],
+      "NVDA 주가 반응(2026-12-22)": [
+        {
+          "date": "2026-12-23",
+          "last_seen": "2026-12-23",
+          "value": "-4.6%"
+        }
+      ],
+      "나스닥 지수 반응": [
+        {
+          "date": "2026-12-23",
+          "last_seen": "2026-12-23",
+          "value": "-1.3%~-1.4%"
         }
       ]
     },
@@ -5035,8 +5226,50 @@
             "from_feed": false
           }
         ]
+      },
+      {
+        "signal": "L1 관련 선행지표 — 엔비디아 신용등급 하향(AI capex 생태계 신용리스크 확대)",
+        "level": "YELLOW",
+        "first_seen": "2026-12-23",
+        "last_seen": "2026-12-23",
+        "count": 1,
+        "summary": "S&P Global이 2026-12-22 엔비디아의 장기 신용등급을 AA에서 AA-로 한 단계 하향하고 전망을 '부정적'으로 제시했다. 사업·재무 펀더멘털은 견조하나 수출통제 위반 가능성, 내부통제 취약점, 경영진 감독 미비, 진행 중인 연방·주 조사(2026-11-08 이사회 독립조사 착수, Jensen Huang-Megaspeed 관련 전직 임원 관계 포함)를 하향 사유로 명시했으며, 위반이 확정되거나 중국 관련 공시가 오해 소지가 있는 것으로 드러나면 추가 하향 가능성을 경고했다. 같은 날 미 하원의 수출통제현대화법 통과(331-0) 소식까지 겹치며 나스닥이 약 1.3% 하락하고 엔비디아 주가는 약 4.6% 급락, 인텔도 4~5%대 하락했다.",
+        "sources": [
+          {
+            "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+            "outlet": "CNBC",
+            "date": "2026-12-22",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827",
+            "outlet": "Investing.com (Reuters)",
+            "date": "2026-12-22",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+            "outlet": "StockAnalysis",
+            "date": "2026-12-22",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.koreatimes.co.kr/world/20261223/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
+            "outlet": "Korea Times (Reuters)",
+            "date": "2026-12-23",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          }
+        ]
       }
     ],
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-23"
   }
 }

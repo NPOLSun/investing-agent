@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0",
-    "last_run": "2026-12-24"
+    "last_run": "2026-12-25"
   },
   "positions": {
     "point-of-load": {
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "observations": {
         "royalty_revenue": [
           {
@@ -71,6 +71,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": \"1차 사건(337-TA-1370/Fed. Cir. 25-1616) Foxconn 라이선스 인정 쟁점은 2026-11-03 구두변론 종료 후 연방순회항소법원 판결 여전히 미발표(2026-12-23 기준), 예상 시기 2027-02~05 변동 없음; 2차 사건(337-TA-1484) evidentiary hearing 2027-01, target date 2027-09-20 재확인, 피고에 Delta·Lishin Electronics·MPS·Quanta·Wistron·Wiwynn 포함; 3차 사건(337-TA-1526) 절차 일정 변동 없음\", \"unit\": \"status\", \"period\": \"2026-12-24\", \"note\": \"전일(12-23) 대비 실질 변동 없음, 신규 판정 없음 - K1·K2 트리거 사건 모두 미확정 상태 지속\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"1차 사건(337-TA-1370/Fed. Cir. 25-1616) Foxconn 라이선스 쟁점은 연방순회항소법원 판결 여전히 미발표(2026-12-25 기준 확인, SEC EDGAR 12월 8-K 신규 공시 없음), 예상 시기 2027-02~05 변동 없음; 2차 사건(337-TA-1484) evidentiary hearing 2027-01, target date 2027-09-20 재확인, 피고에 Delta·Luxshare·Wiwynn·Wistron·Quanta·Chengdu MPS 포함; 3차 사건(337-TA-1526) 절차 일정 변동 없음\", \"unit\": \"status\", \"period\": \"2026-12-25\", \"note\": \"전일(12-24) 대비 실질 변동 없음, 신규 판정·공시 없음 - K1·K2 트리거 사건 모두 미확정 상태 지속\"}"
           }
         ],
         "nvidia_reference": [
@@ -78,6 +83,11 @@
             "date": "2026-12-11",
             "last_seen": "2026-12-11",
             "value": "{\"value\": \"NVIDIA Rubin 플랫폼이 VPD 아키텍처 전반을 채택한다고 밝혔으나, 고볼륨 GPU power-stage 소켓은 MPS가 비용·통합 우위로 더 많이 확보 중이라는 평가가 존재\", \"unit\": \"status\", \"period\": \"2026\", \"note\": \"구체적 소켓 점유율 수치는 확인 안됨, 신규 발표 아님\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"NVIDIA 전력소켓 경쟁 구도 변동 없음 - MPS가 Vera Rubin 세대에서 최대 ~70% 점유 가능성이 있다는 애널리스트·블로그 분석이 다수 재확인되나 해당 분석들의 발행 시점은 2026년 7월경으로 신규 뉴스 아니며 NVIDIA·Vicor 공식 발표 아님; Infineon 은 자체 under-die VPD 토폴로지 개발 지속, Vicor 는 여전히 NVIDIA 차세대 레퍼런스 디자인에 포함된 상태로 교체 확정 사실 없음\", \"unit\": \"status\", \"period\": \"2026-12-25\", \"note\": \"S3 블로그/애널리스트 추정 다수 재확인, 1차 출처(NVIDIA·Google 공식)에 의한 변경 확인 없음 - K4 미해당\"}"
           }
         ],
         "vdc_adoption": [
@@ -254,7 +264,7 @@
       ]
     },
     "optical-material": {
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "observations": {
         "optical_growth": [
           {
@@ -546,7 +556,7 @@
       ]
     },
     "haleu": {
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "observations": {
         "haleu_capacity": [
           {
@@ -593,6 +603,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": \"96 캐스케이드(2033년까지) 목표 및 Oak Ridge $560M 증설 유지, 신규 톤수 수치 없음\", \"unit\": \"\", \"period\": \"2026-12-07\", \"note\": \"2026-12-23 관측과 동일, 변동없음\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"96 캐스케이드(2033년까지) 목표 및 Oak Ridge $560M 증설 유지, 신규 톤수 수치 없음\", \"unit\": \"\", \"period\": \"2026-12-07\", \"note\": \"2026-12-24 관측과 동일, 변동없음\"}"
           }
         ],
         "competitor_haleu": [
@@ -640,6 +655,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": \"0 (미국 내 상업 HALEU 생산 개시 업체 없음, 변동없음)\", \"unit\": \"업체수\", \"period\": \"2026-12-24\", \"note\": \"General Matter(Paducah NRC 심사 중, 상업생산 목표 2029~2030, Texas 인센티브 $6.3M 수령은 Paducah와 별개 초기 부지 지원), Orano USA Project IKE(NRC 초안EIS 라이선싱 권고 후 11/25 공고, 607에이커 부지 소유권 이전 완료, 건설 착공 2027-09·첫 캐스케이드 2031~32 목표), Urenco USA(미국 HALEU는 2030년대초 목표, NM 시설은 5번째 캐스케이드 가동·LEU 확장 단계) 모두 상업 HALEU 생산 미개시\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"0 (미국 내 상업 HALEU 생산 개시 업체 없음, 변동없음)\", \"unit\": \"업체수\", \"period\": \"2026-12-25\", \"note\": \"General Matter(Paducah NRC 심사 중, 상업생산 목표 2029~2030), Orano USA Project IKE(NRC 심사 2027-06-20 완료 목표로 재확인, RAI 응답 12/14 제출, HALEU는 별도 후속시설 필요), Urenco USA(미국 HALEU는 2030년대초 목표, LEU 확장은 700,000 SWU 2027년초 목표로 진행 중) 모두 상업 HALEU 생산 미개시\"}"
           }
         ],
         "doe_award": [
@@ -687,6 +707,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": \"Operation Contract 옵션 미행사 지속, Piketon 장기리스연장 목표시한 2026-12-31 임박(7일 이내)하나 아직 미확정(법적 구속력 없음)\", \"unit\": \"\", \"period\": \"2026-12-24\", \"note\": \"변동없음. Production Contract($900M, 옵션포함 $1.07B)는 별개로 정상 진행 중. 연장 성사 여부는 12/31 전후 추가 확인 필요\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"Operation Contract 옵션 미행사 지속, Piketon 장기리스연장 목표시한 2026-12-31 임박(6일 이내)하나 미확정(법적 구속력 없음)\", \"unit\": \"\", \"period\": \"2026-12-25\", \"note\": \"변동없음, 2026-12-24 관측과 동일. 리스 연장 서명·실행 확인 안 됨. Production Contract($900M, 옵션포함 $1.07B)는 별개로 정상 진행 중. FY2027 DOE 예산상 Advanced Nuclear Fuels Availability(HALEU) 서브프로그램은 이월예산으로 운영 예정\"}"
           }
         ],
         "leu_backlog": [
@@ -734,6 +759,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": 70, \"unit\": \"억달러($7.0B)\", \"period\": \"2026-12-07\", \"note\": \"변동없음, 신규 계약 미확인(Oklo 11/12, X-energy 정의계약 모두 기반영)\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": 70, \"unit\": \"억달러($7.0B)\", \"period\": \"2026-12-07\", \"note\": \"변동없음, 2026-12-24 관측과 동일. 신규 계약 미확인\"}"
           }
         ],
         "DOE_옵션미행사_영향_백로그": [
@@ -914,7 +944,7 @@
       ]
     },
     "smr-developer": {
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "observations": {
         "nrc_permit": [
           {
@@ -966,6 +996,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": \"취득\", \"unit\": \"permit_status\", \"period\": \"2026-11-09\", \"note\": \"2026-12-24 재확인, 변동 없음. Seadrift(Long Mott) 4기 Xe-100 건설허가 유지.\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"취득\", \"unit\": \"permit_status\", \"period\": \"2026-11-09\", \"note\": \"2026-12-25 재확인, 변동 없음. Seadrift(Long Mott) 4기 Xe-100 건설허가 유지.\"}"
           }
         ],
         "dow_fid": [
@@ -1018,6 +1053,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": \"미도달 — 예비투자결정 2027년, 최종투자결정은 2028년 이전 불가\", \"unit\": \"status\", \"period\": \"2026-12\", \"note\": \"2026-12-24 재확인, 신규 보도 없음. K2 임계치(2029년 이후)보다 이른 경로 유지.\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"미도달 — 예비투자결정 2027년 착수, 최종투자결정은 2028년 이전 불가\", \"unit\": \"status\", \"period\": \"2026-12\", \"note\": \"2026-12-25 재확인, 신규 보도 없음. CEO Clay Sell 발언(Dow가 내년 Seadrift 예비투자결정 프로세스 착수 예정) 재확인. K2 임계치(2029년 이후)보다 이른 경로 유지.\"}"
           }
         ],
         "cash_runway": [
@@ -1070,6 +1110,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": 1558.4, \"unit\": \"백만달러 (현금+단기투자, 2026Q3말)\", \"period\": \"2026Q3\", \"note\": \"2026-12-24 재확인, 다음 분기 실적 전으로 신규 10-Q·증자 공시 없음. CEO 외 임원 관련 Form 144(개인 지분 매각 사전신고, 12/23 제출 추정)가 검색에 노출되었으나 세부 내용 미확인 — 회사 차원 신규 증자·희석 근거 없음, K5 해당 없음.\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": 1558.4, \"unit\": \"백만달러 (현금+단기투자, 2026Q3말)\", \"period\": \"2026Q3\", \"note\": \"2026-12-25 재확인, 다음 분기 실적 전으로 신규 10-Q·증자 공시 없음. 12/23 Form 144(임원 개인 지분 매각 사전신고)는 회사 차원 증자·희석 아님 — K5 해당 없음.\"}"
           }
         ],
         "competitor_first": [
@@ -1122,6 +1167,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": 0, \"unit\": \"상업운전 도달 경쟁사 수\", \"period\": \"2026-12\", \"note\": \"2026-12-24 재확인, 전원 상업운전 미도달 유지. TerraPower(2030 완공/2031 가동목표), Kairos Hermes(완공시한 2029-04-30), Oklo(사전신청 단계), NuScale(루마니아 RoPower 퇴출 유지).\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": 0, \"unit\": \"상업운전 도달 경쟁사 수\", \"period\": \"2026-12\", \"note\": \"2026-12-25 재확인, 전원 상업운전 미도달 유지. Kairos는 Omterra와 Hermes 2 제작용량 예약계약 체결(12/23, 공급망 단계)했으나 상업운전과 무관. NuScale은 루마니아 상실에 이어 Pomerantz·Portnoy 등 증권 집단소송 피소(12/22)로 경쟁사 중 가장 부진. TerraPower(2031 가동목표 유지)·Oklo(여전히 라이선스 미취득)·BWXT 변동 없음.\"}"
           }
         ],
         "trisox": [
@@ -1174,6 +1224,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": \"상업생산 전(건설중), 2028년초 목표\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"2026-12-24 재확인, 변동 없음. 신규 10-Q 없음, 기존 open flag(설계변경·조달지연) 외 추가 악화 신호 없음.\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"상업생산 전(건설중), 2028년초 목표\", \"unit\": \"status\", \"period\": \"2026Q4\", \"note\": \"2026-12-25 재확인, 변동 없음. Johnson Fistel 조사 보도가 12/21 재게재됐으나 기존(12/10) 조사와 동일 내용이며 정식 소송 제기는 확인 안 됨 — 기존 open flag 유지.\"}"
           }
         ],
         "주가_IPO대비": [
@@ -4991,6 +5046,11 @@
           "date": "2026-12-24",
           "last_seen": "2026-12-24",
           "value": "미확정 — '지켜보겠다' 유보 재확인(2026-12-22~24), 서명 시 중국 보복 우려는 휴전 연장으로 다소 완화"
+        },
+        {
+          "date": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "value": "미확정/유보(12-22~24) → 서명 의사 공개 표명(NBC, 2026-12-24), '곧' 서명 예정이나 실제 서명 전"
         }
       ],
       "ASML MATCH Act 대응": [
@@ -5103,6 +5163,20 @@
           "date": "2026-12-24",
           "last_seen": "2026-12-24",
           "value": "$388B"
+        }
+      ],
+      "중국 대미 희토류(통제대상 화합물·금속) 수출 감소율": [
+        {
+          "date": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "value": "약 70~75% 감소 (2025-05~2026-09 평균, 통제 시행 전 대비, S&P Global 등 교차확인)"
+        }
+      ],
+      "호르무즈 해협 피격 공방(연료단 간접 참고, L1-L4 직접비해당)": [
+        {
+          "date": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "value": "베선트 美 재무장관, 이란의 유조선 기뢰피격 주장을 '거짓'이라 반박하며 호르무즈 해협은 이란 제외 모든국에 개방돼 있다고 발언(2026-12-25) — 기존 추적 사안의 연장, 새로운 정량 변화 없음"
         }
       ]
     },
@@ -6298,8 +6372,50 @@
             "from_feed": false
           }
         ]
+      },
+      {
+        "signal": "하이퍼스케일러 4사 중 2곳 이상이 capex 가이던스를 하향 (관련 선행지표 — AI칩 대중 수출통제 법안 서명 불확실성 해소 방향, 중국 보복 리스크 지속)",
+        "level": "YELLOW",
+        "first_seen": "2026-12-25",
+        "last_seen": "2026-12-25",
+        "count": 1,
+        "summary": "트럼프 대통령이 2026-12-24 NBC와의 전화 인터뷰에서 상하원 만장일치로 통과한 수출통제현대화법(Export Controls Modernization Act)에 거부권을 행사하지 않고 '곧' 서명하겠다고 밝혔다. 직전까지 '문제를 일으킬 수 있다'며 서명 여부를 유보했던 입장에서 전환된 것으로, 중국은 서명이 현실화될 경우 희토류 전면 수출금지를 포함한 보복조치를 검토 중이라고 재확인됐다(단, 실제 서명 자체는 아직 완료되지 않음).",
+        "sources": [
+          {
+            "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+            "outlet": "NBC News",
+            "date": "2026-12-24",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013",
+            "outlet": "UPI",
+            "date": "2026-12-24",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+            "outlet": "Axios",
+            "date": "2026-12-24",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+            "outlet": "CBS News",
+            "date": "2026-12-24",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          }
+        ]
       }
     ],
-    "last_checked": "2026-12-24"
+    "last_checked": "2026-12-25"
   }
 }

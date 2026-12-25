@@ -1319,7 +1319,7 @@
       ]
     },
     "hyosung-transformer": {
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "observations": {
         "operating_margin": [
           {
@@ -1597,7 +1597,7 @@
       ]
     },
     "hd-hyundai-electric": {
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "observations": {
         "operating_margin": [
           {
@@ -1685,7 +1685,7 @@
       "open_flags": []
     },
     "ess-foil": {
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "observations": {
         "operating_margin": [
           {
@@ -1833,12 +1833,47 @@
             "last_seen": "2026-12-24",
             "value": "23.1GWh (YoY +111.3%, MoM +35.2%)"
           }
+        ],
+        "중국 동력+저장전지 판매(2026년 1~11월)": [
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "2173.6GWh (+53.9% YoY)"
+          }
+        ],
+        "ESS용 저장전지": [
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "750.9GWh (+103.9% YoY)"
+          }
+        ],
+        "동력전지(EV)": [
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "1422.7GWh (+36.2% YoY)"
+          }
+        ],
+        "CATL 소비세(2027년)": [
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "2% → 4%"
+          }
+        ],
+        "CATL 수출환급(2027년)": [
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "6% → 0%"
+          }
         ]
       },
       "open_flags": []
     },
     "ssd-controller": {
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "observations": {
         "top_customer_share": [
           {
@@ -1911,6 +1946,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": \"고객 샘플링 지속(2026Q4), 양산은 2027년 전망 (변동 없음)\", \"unit\": \"일정\", \"period\": \"2026-12-24 확인\", \"note\": \"Marvell Bravera SC6(MV-SF1410), 이전 관측 대비 변동 없음. 양산 미도달 → K1 AND조건 여전히 미충족\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"고객 샘플링 지속(2026Q4), 양산은 2027년 중반 전망 (변동 없음)\", \"unit\": \"일정\", \"period\": \"2026-12-25 확인\", \"note\": \"Marvell Bravera SC6(MV-SF1410), 이전 관측 대비 변동 없음. 양산 미도달 → K1 AND조건 여전히 미충족\"}"
           }
         ],
         "essd_shipment": [
@@ -2262,7 +2302,7 @@
       ]
     },
     "optical-align": {
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "observations": {
         "cpo_timeline": [
           {
@@ -2304,6 +2344,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": 2028, \"unit\": \"연도\", \"period\": \"2026-06(SemiAnalysis 전망, 변경 없음)\", \"note\": \"12/24 재검색, 6월 SemiAnalysis 보고서(CPO 대량상용화 2028~2029 지연) 이후 신규 업데이트 없음. K5(2029년 이후) 미해당\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": 2028, \"unit\": \"연도\", \"period\": \"2026-11-20(Digitimes), 2026-06(SemiAnalysis)\", \"note\": \"Digitimes(2026-11-20) 보도: 하이브리드본딩 수율 문제로 CPO 대량 출하가 2027년말까지 지연 가능. 기존 SemiAnalysis(2028~2029) 전망과 동일 범위, thesis 가정(2028) 내 유지. 자료 발행일이 5주 전으로 '신규' 아님, K5(2029년 이후) 미해당\"}"
           }
         ],
         "부당이득 추정액": [
@@ -2362,6 +2407,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": 981, \"unit\": \"억원\", \"period\": \"2026-12-13\", \"note\": \"12/24 재확인(16회차 CB 취득 기사에서 재인용), 누적 981억·올해 신규 876억(CPO 423억=48%)·잔여 472억에서 변동 없음\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": 981, \"unit\": \"억원\", \"period\": \"2026-12-13\", \"note\": \"12/25 재확인, 신규 공시 없음. 누적 981억(올해 신규 876억 중 CPO 423억=48%, 잔여 472억)에서 변동 없음\"}"
           }
         ],
         "diluted_shares": [
@@ -2374,6 +2424,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": 10309, \"unit\": \"만주\", \"period\": \"2026-12-24\", \"note\": \"16회차 CB(권면 120억원, 전환가 1,150원, 전환가능 약 1,043만주=발행주식의 18.3%) 전량을 콜옵션 행사로 장외매수 취득 결정(2026-12-24 이사회). 자기사채 보유기간 동안 해당 물량 희석 제거. 기존 10,309만주 추정(18회CB+19회BW 기준, 2026-12-02)에 16회차 CB가 별도 포함됐는지 불분명하고, 12/21 기사의 18회CB+19회BW 희석가능물량 4,242만주와도 수치 정합성 불일치 — 총 완전희석 주식수 재계산 필요\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": 10291, \"unit\": \"만주\", \"period\": \"2026-12-24~25\", \"note\": \"12/24 flag(수치 불일치) 재계산으로 해소: 발행주식 7,092.28만주 + 16~19회 CB·BW 희석가능 총 4,241.65만주 중 16회차(1,043만주)는 회사가 자기사채로 취득·보유 중이라 보유기간 중 비희석 처리 → 7,092.28+(4,241.65-1,043)=약 10,291만주. 기존 추정(10,309만)과 거의 일치, 보유기간 동안 유효\"}"
           }
         ],
         "revenue_2027": [
@@ -2406,6 +2461,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": \"1570~1625\", \"unit\": \"억원\", \"period\": \"2027(유진투자/메리츠 추정)\", \"note\": \"12/24 재확인, 변동 없음, 실제 진척치 아닌 추정 baseline 유지\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"1570~1625\", \"unit\": \"억원\", \"period\": \"2027(유진투자/메리츠 추정)\", \"note\": \"12/25 재확인, 변동 없음. 실제 진척치 아닌 추정 baseline 유지\"}"
           }
         ],
         "누적 수주잔고": [
@@ -2710,7 +2770,7 @@
       ]
     },
     "power-generation": {
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "observations": {
         "energy_opm": [
           {
@@ -2795,6 +2855,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": \"시공사 재입찰 절차 지속, 신규 시공사 미확정 (변화 없음)\", \"unit\": \"\", \"period\": \"2026-12\", \"note\": \"2026-12-24 재확인 결과 12/23 관측과 동일 사건, 레벨 변화 없음. 자료기준일 여전히 2026-12-09~10로 7일 이내 신규뉴스 없음. 기자재공급계약(5.6조원) 별개 유지. RED 유지(변화 없음)\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"시공사 재입찰 절차 지속, 신규 시공사 미확정 (변화 없음)\", \"unit\": \"\", \"period\": \"2026-12\", \"note\": \"2026-12-25 재확인 결과 12/24 관측과 동일 사건, 레벨 변화 없음. 자료기준일 여전히 2026-12-09~10로 7일 이내 신규뉴스 없음. 기자재공급계약(5.6조원) 별개 유지. RED 유지(변화 없음)\"}"
           }
         ],
         "기자재 공급계약": [
@@ -2865,6 +2930,11 @@
             "date": "2026-12-17",
             "last_seen": "2026-12-17",
             "value": "{\"value\": \"X-energy/Dow Seadrift(Xe-100) 프로젝트의 PID가 2027년 하반기로 지연, FID는 2028년 유지(기존 전망 대비 지연)\", \"unit\": \"\", \"period\": \"2026-12\", \"note\": \"X-energy CEO 12/8 Reuters Energy LIVE 발언 기준(자료기준일 2026-12-08, 9일 전이라 7일 기준 신규뉴스는 아님). K6에서 명시한 사례(X-energy·Dow)에 해당하므로 다음 점검 시 재확인 필요\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"X-energy/Dow Seadrift(Xe-100) FID 2027년 전망 유지, 변화 없음\", \"unit\": \"\", \"period\": \"2026-12\", \"note\": \"Dow가 2026-11 NRC 건설허가를 조기 취득했으나 예비승인은 내년, FID는 수개월 후로 2027년 전망 유지. 12/17 관측(X-energy CEO 12/8 발언) 및 12/2 NucNet 보도와 동일 사건, 7일 이내 신규뉴스 아님\"}"
           }
         ],
         "Project Kilby 규모": [
@@ -3288,11 +3358,45 @@
               "from_feed": false
             }
           ]
+        },
+        {
+          "signal": "체코 두코바니 원전 시공사 재선정 절차",
+          "level": "RED",
+          "first_seen": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "count": 1,
+          "summary": "한수원-대우건설·두산에너빌리티 컨소시엄의 기존 시공 협약은 11/20 공식 종료됐고, 12/10 시작된 신규 시공사 재입찰(삼성물산·현대건설·GS건설·대우건설·DL이앤씨·두산에너빌리티 6개사 참여) 절차가 12/25 현재도 진행 중이며 신규 시공사는 아직 미확정이다. 2027년 4월 건설허가 신청, 2027년 7월까지 신규 시공사 계약이라는 기존 일정에는 변화가 없다.",
+          "sources": [
+            {
+              "url": "https://www.segye.com/newsView/20261210505730",
+              "outlet": "세계일보",
+              "date": "2026-12-10",
+              "tier": "S2",
+              "note": "",
+              "from_feed": false
+            },
+            {
+              "url": "https://www.sisajournal.com/news/articleView.html?idxno=397119",
+              "outlet": "시사저널",
+              "date": "2026-12-10",
+              "tier": "S2",
+              "note": "",
+              "from_feed": false
+            },
+            {
+              "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283369",
+              "outlet": "Businesskorea",
+              "date": "2026-12-10",
+              "tier": "S2",
+              "note": "",
+              "from_feed": false
+            }
+          ]
         }
       ]
     },
     "hpa-equipment": {
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "observations": {
         "hpsp_hpa_revenue": [
           {
@@ -3344,6 +3448,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": 516, \"unit\": \"억원(HPSP 전체매출, 2026Q3 확정실적)\", \"period\": \"2026Q3\", \"note\": \"2026Q4 실적 아직 미발표. KB증권(매출 1244억원, +136% YoY) · NH투자증권(매출 1153.9억원) 등은 애널리스트 추정치일 뿐 확정 공시 아님. 확정 기준 전회(2026-12-23) 대비 변화 없음\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": 516, \"unit\": \"억원(HPSP 전체매출, 2026Q3 확정실적)\", \"period\": \"2026Q3\", \"note\": \"HPSP 2026Q4 실적 아직 미발표. KB증권(매출 1244억원, +136% YoY) · NH투자증권(매출 1153.9억원) 등은 애널리스트 추정치일 뿐 확정 공시 아님. 확정 기준 전회(2026-12-24) 대비 변화 없음\"}"
           }
         ],
         "lawsuit": [
@@ -3396,6 +3505,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": \"본안 미선고, 선고기일 2027-01-21 유지\", \"unit\": \"\", \"period\": \"2026-12\", \"note\": \"재검색 결과 2026-11-26 변론종결 이후 신규 절차 진행 보도 없음. 별도 트랙인 '027특허 심결취소소송은 대법원 심리불속행 기각(2026-11-19)으로 이미 확정된 건으로 신규 아님. 전회(2026-12-23) 대비 변화 없음. K1/A1 트리거 없음\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"본안 미선고, 선고기일 2027-01-21 유지\", \"unit\": \"\", \"period\": \"2026-12\", \"note\": \"재검색 결과 2026-11-26 변론종결 이후 신규 절차 진행 보도 없음. 전회(2026-12-24) 대비 변화 없음. K1/A1 트리거 없음\"}"
           }
         ],
         "hpa_units": [
@@ -3431,7 +3545,7 @@
           },
           {
             "date": "2026-12-23",
-            "last_seen": "2026-12-24",
+            "last_seen": "2026-12-25",
             "value": "{\"value\": 3, \"unit\": \"대(누적 출하, 변동없음)\", \"period\": \"2026-11\", \"note\": \"파운드리75매(2026-03)/낸드125매(2026-08)/D램125매(2026-11-24) 기존 확인분과 동일. 신규 출하·추가(2nd) 수주 보도 없음\"}"
           }
         ],
@@ -3480,6 +3594,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": \"2~3곳(확인 불일치 지속)\", \"unit\": \"곳\", \"period\": \"2026-12\", \"note\": \"매체별 서술 불일치(총 2곳 vs 파운드리·낸드·D램 개별 고객) 지속, 회사 공식 확인 없음. 신규 고객사 확대 보도 없음. 전회(2026-12-23) 대비 변화 없음\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": \"2~3곳(확인 불일치 지속)\", \"unit\": \"곳\", \"period\": \"2026-12\", \"note\": \"매체별 서술 불일치(총 2곳 vs 파운드리·낸드·D램 개별 고객) 지속, 회사 공식 확인 없음. 신규 고객사 확대 보도 없음. 전회(2026-12-24) 대비 변화 없음\"}"
           }
         ],
         "hpo_orders": [
@@ -3527,6 +3646,11 @@
             "date": "2026-12-24",
             "last_seen": "2026-12-24",
             "value": "{\"value\": 0, \"unit\": \"건\", \"period\": \"2026-12\", \"note\": \"다수 고객사와 HPO 공급 협의 지속 보도만 있고 수주 확정 소식 없음. 전회(2026-12-23)와 동일\"}"
+          },
+          {
+            "date": "2026-12-25",
+            "last_seen": "2026-12-25",
+            "value": "{\"value\": 0, \"unit\": \"건\", \"period\": \"2026-12\", \"note\": \"다수 고객사와 HPO 공급 협의 지속 보도만 있고 수주 확정 소식 없음. 전회(2026-12-24)와 동일\"}"
           }
         ],
         "HBM4E 투자 규모": [
@@ -3556,7 +3680,7 @@
   },
   "groups": {
     "us-transformer": {
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "observations": {
         "2027년 미국 상업부문 전력판매 YoY": [
           {
@@ -3711,6 +3835,11 @@
           "date": "2026-12-17",
           "last_seen": "2026-12-17",
           "value": "변동 없음 — $730B 안팎 유지, L1 미충족(2026-12-16 관측과 동일)"
+        },
+        {
+          "date": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "value": "변동 없음 — $730B 안팎 유지, L1 미충족 (2026-12-24 기존 관측과 동일)"
         }
       ],
       "네오클라우드/전문 데이터센터 개발사 capex 전망(BI, 2027-2030 누적)": [
@@ -3735,6 +3864,11 @@
           "date": "2026-12-14",
           "last_seen": "2026-12-14",
           "value": "Q2 2026 11.7GW → Q3 2026 8.4GW(-28%) → 10월 4.6GW 반등 — 2개 분기 연속 감소 요건 미충족(변동 없음, 금주 신규 집계 확인 안됨)"
+        },
+        {
+          "date": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "value": "변동 없음 — 10월 기준 가속 추세(ConstructConnect $51.8B 월간최고치) 유지, L2 미충족. 단 뉴욕주 모라토리엄 2027년말까지 연장 및 재생에너지 의무화(20MW+ 70%) 신규 서명(2026-12-24) — 州 단위 규제리스크 추가"
         }
       ],
       "대형 전력용 변압기 리드타임": [
@@ -3767,6 +3901,11 @@
           "date": "2026-12-22",
           "last_seen": "2026-12-22",
           "value": "평균 128주, 대형 300MVA+ 22~28개월, 100MVA+ 커스텀 최대 48개월(4년), GSU 약 144주 — 3년 이하 전환 신호 없음, L3 미충족"
+        },
+        {
+          "date": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "value": "변동 없음 — 3년 이하 전환 신호 없음, L3 미충족"
         }
       ],
       "SMR 착공 현황": [
@@ -3799,6 +3938,11 @@
           "date": "2026-12-22",
           "last_seen": "2026-12-22",
           "value": "Natrium(2026-04-23 착공)·Kairos Hermes2 착공 유지, Seadrift Xe-100 4기는 2026-11-09 NRC 건설허가 단계(미착공) — L4 미충족"
+        },
+        {
+          "date": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "value": "변동 없음 — Natrium·Kairos Hermes2 착공 유지, Seadrift 미착공(허가단계), L4 미충족"
         }
       ],
       "BI 2027-2030 네오클라우드/전문 데이터센터 개발사 capex 전망": [
@@ -5178,6 +5322,48 @@
           "last_seen": "2026-12-25",
           "value": "베선트 美 재무장관, 이란의 유조선 기뢰피격 주장을 '거짓'이라 반박하며 호르무즈 해협은 이란 제외 모든국에 개방돼 있다고 발언(2026-12-25) — 기존 추적 사안의 연장, 새로운 정량 변화 없음"
         }
+      ],
+      "미 AI칩 수출통제법(Export Controls Modernization Act) 서명 여부": [
+        {
+          "date": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "value": "트럼프 '곧 서명' 의사 재확인(NBC, 2026-12-24~25), 실제 서명은 아직 미완료. 중국 외교부가 2026-12-25 '아무도 이득 없다'며 정치화·무기화 중단 재촉구, 법제화 강행 시 단호 대응 경고 — 기존 2026-12-23~24 관측(희토류 전면수출금지 검토)과 동일선상, 신규 정량변화 없음"
+        }
+      ],
+      "쿠웨이트-이란 긴장": [
+        {
+          "date": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "value": "2026-12-25 쿠웨이트군, 적대적 드론 요격 발표 및 이란 배후 지목 — 11월 공격에 이은 연장선, L1-L4 직접 비해당"
+        }
+      ],
+      "모라토리엄 연장": [
+        {
+          "date": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "value": "2027년 말까지"
+        }
+      ],
+      "재생에너지 의무화 기준": [
+        {
+          "date": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "value": "20MW 이상 시설, 2040년까지 70%"
+        }
+      ],
+      "모라토리엄 적용 기준": [
+        {
+          "date": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "value": "36MW 이상 신규 시설"
+        }
+      ],
+      "커뮤니티 투자펀드": [
+        {
+          "date": "2026-12-25",
+          "last_seen": "2026-12-25",
+          "value": "MW당 최소 $100만"
+        }
       ]
     },
     "open_flags": [
@@ -6409,6 +6595,82 @@
             "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
             "outlet": "CBS News",
             "date": "2026-12-24",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          }
+        ]
+      },
+      {
+        "signal": "미국 데이터센터 신규 착공 건수 2개 분기 연속 감소 (관련 선행지표 — 뉴욕주 데이터센터 모라토리엄 연장 및 재생에너지 의무화)",
+        "level": "YELLOW",
+        "first_seen": "2026-12-25",
+        "last_seen": "2026-12-25",
+        "count": 1,
+        "summary": "뉴욕 호컬 주지사가 2026-12-24 'Responsible Data Center Development Act'에 서명해 대형 데이터센터 건설 모라토리엄을 2027년 말까지 연장했다. 20MW 이상 시설은 2040년까지 전력의 70%를 재생에너지로 조달해야 하고, 36MW 이상 시설은 모라토리엄 적용과 함께 지역설명회·커뮤니티혜택협약·투자펀드(MW당 최소 $100만) 의무가 부과되며, 판매세 면제 등 州 세제혜택도 배제된다.",
+        "sources": [
+          {
+            "url": "https://www.yahoo.com/news/politics/articles/hochul-signs-data-center-moratorium-150152636.html",
+            "outlet": "Yahoo News",
+            "date": "2026-12-24",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://seekingalpha.com/news/4686659-n-y-governor-signs-bill-to-extend-data-center-moratorium-through-end-of-2027",
+            "outlet": "Seeking Alpha",
+            "date": "2026-12-24",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://cbs6albany.com/news/local/governor-kathy-hochul-signs-data-center-regulations-into-law-extends-moratorium-through-2027-responsible-data-center-development-act-new-york-big-tech-technology-energy-requirements-development-authority-and-department-of-public-service-permits-cbs6-wrgb",
+            "outlet": "CBS6 Albany",
+            "date": "2026-12-24",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://bytewire.news/hochul-signs-amended-data-center-law-extending-moratorium-2027/",
+            "outlet": "ByteWire News",
+            "date": "2026-12-24",
+            "tier": "S3",
+            "note": "",
+            "from_feed": false
+          }
+        ]
+      },
+      {
+        "signal": "호르무즈/걸프 지정학 긴장 확대 (연료단 간접 참고, L1-L4 직접 비해당)",
+        "level": "YELLOW",
+        "first_seen": "2026-12-25",
+        "last_seen": "2026-12-25",
+        "count": 1,
+        "summary": "쿠웨이트군이 2026-12-25 영공 내 적대적 드론을 요격했다고 발표했고, 이란을 배후로 지목했다. 11월에도 유사한 쿠웨이트向 공격이 있었으며 이란은 혐의를 부인했다. 걸프 지역 긴장이 이어지는 가운데 전력 밸류체인 최상단(연료) 리스크로만 참고할 사안이다.",
+        "sources": [
+          {
+            "url": "https://telanganatoday.com/kuwait-counters-drone-attacks",
+            "outlet": "Telangana Today",
+            "date": "2026-12-25",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://www.wam.ae/en/article/c3wvw23-kuwaiti-air-defences-responding-hostile-drone",
+            "outlet": "WAM (UAE 국영통신)",
+            "date": "2026-12-25",
+            "tier": "S2",
+            "note": "",
+            "from_feed": false
+          },
+          {
+            "url": "https://menafn.com/1112162817/Kuwaits-Air-Defences-Counter-Hostile-Drone-Attacks-Army",
+            "outlet": "MENAFN",
+            "date": "2026-12-25",
             "tier": "S2",
             "note": "",
             "from_feed": false

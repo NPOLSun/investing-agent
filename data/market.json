@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-25 07:30 KST",
+  "asof": "2026-12-25 16:30 KST",
   "date": "2026-12-25",
-  "market": "us",
+  "market": "kr",
   "prices": {
     "VICR": {
       "ticker": "VICR",
@@ -39,64 +39,64 @@
       "ticker": "298040",
       "name": "효성중공업",
       "market": "KR",
-      "price": 2213000,
-      "change_pct": 1.42,
-      "volume_ratio": 1.02,
-      "market_cap": null
+      "price": 2193000,
+      "change_pct": -0.9,
+      "volume_ratio": 0.66,
+      "market_cap": 20476707408000
     },
     "267260": {
       "ticker": "267260",
       "name": "HD현대일렉트릭",
       "market": "KR",
-      "price": 555000,
-      "change_pct": 1.46,
-      "volume_ratio": 0.56,
-      "market_cap": null
+      "price": 551000,
+      "change_pct": -0.72,
+      "volume_ratio": 0.51,
+      "market_cap": 19898018520000
     },
     "006110": {
       "ticker": "006110",
       "name": "삼아알미늄",
       "market": "KR",
-      "price": 57400,
-      "change_pct": 2.14,
-      "volume_ratio": 1.01,
-      "market_cap": null
+      "price": 56200,
+      "change_pct": -2.09,
+      "volume_ratio": 0.53,
+      "market_cap": 851450516500
     },
     "440110": {
       "ticker": "440110",
       "name": "파두",
       "market": "KR",
-      "price": 34150,
-      "change_pct": 5.08,
-      "volume_ratio": 0.66,
-      "market_cap": null
+      "price": 34300,
+      "change_pct": 0.44,
+      "volume_ratio": 0.94,
+      "market_cap": 1714680937250
     },
     "043260": {
       "ticker": "043260",
       "name": "성호전자",
       "market": "KR",
-      "price": 18280,
-      "change_pct": -1.24,
-      "volume_ratio": 0.63,
-      "market_cap": null
+      "price": 17780,
+      "change_pct": -2.74,
+      "volume_ratio": 0.91,
+      "market_cap": 1338515783520
     },
     "122640": {
       "ticker": "122640",
       "name": "예스티",
       "market": "KR",
-      "price": 30100,
-      "change_pct": 2.21,
-      "volume_ratio": 0.43,
-      "market_cap": null
+      "price": 30200,
+      "change_pct": 0.33,
+      "volume_ratio": 0.34,
+      "market_cap": 661447978750
     },
     "034020": {
       "ticker": "034020",
       "name": "두산에너빌리티",
       "market": "KR",
-      "price": 57200,
-      "change_pct": 9.79,
-      "volume_ratio": 2.3,
-      "market_cap": null
+      "price": 55000,
+      "change_pct": -3.85,
+      "volume_ratio": 0.73,
+      "market_cap": 35166806915400
     }
   }
 }
